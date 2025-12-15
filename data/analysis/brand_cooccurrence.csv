@@ -1,0 +1,501 @@
+brand1,brand2,avg_crossshop_pct,edge_count
+Lovesac,The Home Depot,93.33333333333333,3
+Regal Nails Salon & Spa,Walmart,85.0,8
+Lovesac,Market Street,83.33333333333333,3
+Factory Connection,Walmart,80.66666666666667,3
+Camping World,Walmart,80.25,4
+CrossFit,Whole Foods Market,80.0,3
+Lovesac,CVS,80.0,3
+Spring Market,Walmart,77.375,8
+Brookshire Brothers,Walmart,77.0,10
+SmartStyle Family Hair Salons,Walmart,77.0,11
+L&W Supply,The Home Depot,76.0,3
+SAS San Antonio Shoemakers,Walmart,75.16666666666667,6
+Christian Brothers Automotive,Kroger,75.0,3
+Movie Tavern by Marcus,Walmart,74.66666666666667,3
+United Refrigeration,QuikTrip,74.4,5
+Petsense,Walmart,74.33333333333333,3
+FleetPride,Walmart,73.25,4
+Caliber Auto Care,H-E-B,73.0,5
+Murco Wall,The Home Depot,72.66666666666667,6
+Lovesac,Kroger,72.5,4
+Ferguson,The Home Depot,71.9,10
+E-Z Mart,Walmart,71.6,15
+Workout Anytime,Walmart,71.44444444444444,9
+Corner Bakery Cafe,Dollar General,71.33333333333333,3
+Valvoline Express Care,Walmart,71.25,8
+Lovesac,Chick-fil-A,71.25,4
+Daylight Donuts,Walmart,71.0,3
+Save-A-Lot,Walmart,71.0,3
+CrossFit,Walmart,70.875,8
+WSS,Walmart,70.8,10
+StretchLab,Chick-fil-A,70.75,4
+Crumbl Cookies,Chick-fil-A,70.66666666666667,3
+Exxon Mobil,Famous Footwear,70.0,3
+Texas Family Fitness,RaceTrac,70.0,6
+Kwik Chek now TXB,Walmart,70.0,6
+Metro by T-Mobile,Walmart,69.8,15
+Penske Truck Rental,7-Eleven,69.5,14
+Cricket Wireless,Walmart,69.42857142857143,28
+Little Caesars,Walmart,69.09278350515464,97
+Redbox,Walmart,68.75,4
+Huddle House,Walmart,68.66666666666667,3
+Caliber Auto Care,Chick-fil-A,68.57142857142857,7
+MainStay Suites,Walmart,68.33333333333333,3
+Atwoods Ranch & Home,Walmart,68.16666666666667,6
+Ashley Stewart,Walmart,68.0,4
+U-Haul,Walmart,67.96666666666667,30
+Caliber Auto Care,Kroger,67.85714285714286,7
+Shell Oil,Hollister,67.66666666666667,3
+Caliber Auto Care,Walmart,67.5,8
+Kroger Fuel Center,Kroger,67.42105263157895,19
+Pilot Flying J,Walmart,67.33333333333333,9
+Dollar Tree,Walmart,67.25,148
+Bowlero,Walmart,67.25,4
+El Rancho Supermercado,Walmart,67.2,20
+Exxon Mobil,Walmart,67.14285714285714,98
+Ace Hardware,Walmart,67.04,25
+CrossFit,Starbucks,66.85714285714286,7
+Cato Fashions,Walmart,66.76666666666667,30
+Dollar General,Walmart,66.69322709163346,251
+ALDI,AT&T,66.66666666666667,3
+Ferguson,Walmart,66.66666666666667,9
+Tempur,Kroger,66.66666666666667,3
+Eagle Transmission,Nike,66.66666666666667,3
+StretchLab,Costco,66.66666666666667,3
+Tractor Supply Co.,Walmart,66.37037037037037,27
+Zumiez,Walmart,66.125,8
+Chicken Express,Walmart,66.10526315789474,57
+CrossFit,Target,66.0,6
+Texas de Brazil,Walmart,66.0,3
+Comet Cleaners,Walmart,65.7,10
+Hopdoddy Burger Bar,Target,65.66666666666667,3
+HomeSense,Walmart,65.66666666666667,3
+ALDI,Walmart,65.65853658536585,41
+Murphy USA,Walmart,65.4065934065934,91
+Lovesac,7-Eleven,65.4,5
+Pet Supermarket,Kroger,65.33333333333333,6
+Movie Tavern by Marcus,QuikTrip,65.33333333333333,3
+Boost Mobile,Walmart,65.25,8
+Williams Chicken,Walmart,65.17647058823529,17
+Citi Trends,Walmart,65.11111111111111,18
+SNIPES,Walmart,65.0,4
+Johnson Fitness & Wellness,Target,65.0,3
+Mobil,Walmart,64.83333333333333,18
+Penske Truck Rental,Walmart,64.64285714285714,14
+uBreakiFix,Walmart,64.6,5
+Caliber Auto Care,7-Eleven,64.5,10
+White Cap,QuikTrip,64.4,10
+United Refrigeration,7-Eleven,64.4,5
+CrossFit,Sprouts Farmers Market,64.33333333333333,3
+H&R Block,Target,64.33333333333333,3
+,Walmart,64.33333333333333,3
+Kendra Scott,Walmart,64.33333333333333,6
+Phillips 66,Walmart,64.27272727272727,11
+Ferguson,7-Eleven,64.27272727272727,11
+Lovesac,Circle K,64.25,4
+Dairy Queen,Walmart,64.24657534246575,73
+United Refrigeration,The Home Depot,64.2,5
+AT&T,Walmart,64.19444444444444,72
+Rainbow Shops,Walmart,64.0625,16
+Exxon Mobil,Old Navy,64.0,4
+White Cap,The Home Depot,64.0,10
+Walmart Fuel Station,Walmart,64.0,12
+Caliber Auto Care,Shell Oil,63.75,4
+Dutch Bros Coffee,Walmart,63.714285714285715,42
+Pizza Patrón,Walmart,63.69230769230769,13
+Trek Bicycle,Walmart,63.6,5
+Ferguson,H-E-B,63.5,4
+Cotton On,Walmart,63.5,4
+La Michoacana Meat Market,Walmart,63.5,10
+Sherwin-Williams,The Home Depot,63.41509433962264,53
+Shell Oil,Walmart,63.376068376068375,117
+Family Dollar Stores,Walmart,63.367441860465114,215
+Cambria Suites,Walmart,63.333333333333336,3
+Lovesac,QuikTrip,63.333333333333336,3
+99 Cents Only Stores,Walmart,63.27272727272727,11
+Enterprise Rent-A-Car,Walmart,63.22727272727273,22
+AutoZone,Walmart,63.1731843575419,179
+Burger King,Walmart,63.17272727272727,110
+Belk,Walmart,63.125,8
+Taco Casa,Walmart,63.09615384615385,52
+EoS Fitness,Walmart,63.0,3
+World Market,Walmart,63.0,7
+Great Clips,Walmart,62.8955223880597,134
+ideal dental,Walmart,62.81818181818182,11
+Pizza Hut,Walmart,62.790849673202615,153
+Jack in the Box,Walmart,62.60674157303371,178
+CrossFit,Chick-fil-A,62.6,5
+Vans,Walmart,62.5,12
+Brakes Plus,Walmart,62.5,44
+Pigtails & Crewcuts,Walmart,62.5,4
+FASTSIGNS,Walmart,62.5,8
+Penske Truck Rental,Shell Oil,62.5,6
+Paper Source,Target,62.5,4
+Cicis,Walmart,62.3728813559322,59
+CEFCO,Whataburger,62.333333333333336,3
+Caliber Collision,Walmart,62.270270270270274,37
+Minuteman Press,Walmart,62.2,5
+Kid Care Pediatrics,Kroger,62.0,3
+NAPA Auto Parts,Walmart,61.8,25
+Motel 6,Walmart,61.75,28
+Smallcakes,Kroger,61.666666666666664,9
+L&W Supply,QuikTrip,61.666666666666664,3
+Goodwill Industries,Walmart,61.666666666666664,33
+Valentino,7-Eleven,61.666666666666664,3
+Caliber Auto Care,Circle K,61.6,5
+Sonic,Walmart,61.58964143426295,251
+Subway,Walmart,61.58258258258258,333
+United States Postal Service (USPS),Walmart,61.54022988505747,174
+Baskin Robbins,Walmart,61.5,8
+Home Zone Furniture,Walmart,61.5,6
+Texas Tool Traders,The Home Depot,61.5,6
+Pollo Campero,Walmart,61.4,5
+H&R Block,H-E-B,61.333333333333336,3
+FASTSIGNS,Chipotle Mexican Grill,61.333333333333336,3
+Lovesac,Costco,61.333333333333336,3
+WB Liquors & Wine,Costco,61.25,4
+Spectrum,Walmart,61.22727272727273,22
+Ferguson,QuikTrip,61.22222222222222,9
+Family Thrift Center,Walmart,61.2,5
+AAMCO Transmissions,Walmart,61.0,3
+Rack Room Shoes,Walmart,61.0,15
+sweetgreen,Chick-fil-A,61.0,3
+Jiffy Lube,Walmart,60.90909090909091,33
+Firestone Complete Auto Care,Walmart,60.875,40
+E-Z Mart,H-E-B,60.875,8
+Valentino,QuikTrip,60.666666666666664,3
+Valentino,Walmart,60.666666666666664,3
+pOpshelf,Walmart,60.64,25
+MedExpress Urgent Care,QuikTrip,60.6,5
+Wingstop,Walmart,60.528301886792455,106
+MoneyPass ATM,Walmart,60.5,4
+Hibbett Sports,Walmart,60.458333333333336,24
+Fast-Fix,Walmart,60.42857142857143,7
+Concentra,Walmart,60.357142857142854,14
+KFC,Walmart,60.34285714285714,70
+Popeyes Louisiana Kitchen,Walmart,60.33,100
+CEFCO,Walmart,60.2,5
+Red Robin Gourmet Burgers,Walmart,60.142857142857146,7
+Burlington,Walmart,60.142857142857146,28
+Monarch Dental,Walmart,60.11538461538461,26
+Penske Truck Rental,QuikTrip,60.083333333333336,12
+Cycle Gear,QuikTrip,60.0,4
+Round Table Pizza,Kroger,60.0,3
+Hobby Lobby Stores,Walmart,59.833333333333336,30
+Valero Energy,Walmart,59.78048780487805,123
+Panda Express,Walmart,59.755102040816325,98
+Health Mart,Walmart,59.75,16
+Restaurant Depot,Walmart,59.75,4
+SCP Distributors,7-Eleven,59.75,8
+Kroger Fuel Center,Walmart,59.73684210526316,19
+Golden Chick,Walmart,59.725,80
+Five Below,Walmart,59.708333333333336,48
+Caliber Auto Care,Burger King,59.666666666666664,3
+Sally Beauty Supply,Walmart,59.656716417910445,67
+DTLR,Walmart,59.625,8
+FedEx,Walmart,59.55263157894737,38
+SOI Brow Threading,Walmart,59.333333333333336,15
+Simple Simon’s Pizza,Walmart,59.333333333333336,6
+H&R Block,Kroger,59.333333333333336,3
+Sarku Japan,Walmart,59.333333333333336,3
+Sport Clips,Walmart,59.32,50
+Scooter’s Coffee and Yogurt,Walmart,59.25,24
+Pure Barre,Chick-fil-A,59.2,10
+Fatburger,Walmart,59.166666666666664,6
+Western Union,Walmart,59.07692307692308,13
+Sunoco,Walmart,59.04347826086956,23
+Anytime Fitness,Big Lots Stores,59.0,4
+Pigtails & Crewcuts,Chick-fil-A,59.0,4
+Precision Tune Auto Care,Walmart,59.0,3
+Mexican Inn Cafe,Walmart,59.0,7
+Quest Diagnostics,Chevron,59.0,3
+The Cheesecake Factory,Walmart,59.0,7
+Meineke Car Care Centers,Walmart,58.88235294117647,17
+Valvoline Express Care,H-E-B,58.833333333333336,6
+uBreakiFix,Kroger,58.8,5
+Take 5 Oil Change,Walmart,58.785714285714285,56
+Black Bear Diner,Walmart,58.75,4
+Taco Bell,Walmart,58.721311475409834,183
+Uptown Cheapskate,Walmart,58.714285714285715,14
+Simple Simon’s Pizza,QuikTrip,58.666666666666664,6
+Movie Tavern by Marcus,Chick-fil-A,58.666666666666664,3
+Studio 6,Walmart,58.6,5
+United Refrigeration,Walmart,58.6,5
+Valvoline,Walmart,58.583333333333336,24
+Bonchon,Walmart,58.5,4
+Apple Retail Store,Walmart,58.5,4
+Whataburger,Walmart,58.467455621301774,169
+Wireless Zone,Walmart,58.4,5
+QuikTrip,Walmart,58.375,168
+SAS San Antonio Shoemakers,Murphy USA,58.333333333333336,3
+PostNet,Walmart,58.285714285714285,7
+Club Pilates,Target,58.27272727272727,11
+Texas Family Fitness,Target,58.25,4
+Buckle,Walmart,58.1875,16
+El Pollo Regio,Walmart,58.170731707317074,41
+Ross Stores,Walmart,58.13793103448276,58
+Kroger,Walmart,58.11864406779661,59
+ConocoPhillips,Walmart,58.11764705882353,17
+Knockouts,Walmart,58.09090909090909,11
+AAMCO Transmissions,Murphy USA,58.0,3
+CrossFit,Burger King,58.0,3
+John Deere,Walmart,58.0,5
+Alphagraphics,Chipotle Mexican Grill,58.0,4
+Swig,Walmart,58.0,10
+Perfumania,Walmart,58.0,5
+Yogurtland,Walmart,58.0,5
+Take 5 Car Wash,Walmart,57.95454545454545,22
+Smallcakes,Chick-fil-A,57.888888888888886,9
+ZIPS Car Wash,Walmart,57.88,25
+YMCA,Walmart,57.875,8
+GameStop,Walmart,57.85,80
+Planet Fitness,Walmart,57.80487804878049,41
+Supercuts,Walmart,57.69642857142857,56
+North Italia Restaurant,Target,57.666666666666664,3
+Aritzia,Target,57.666666666666664,3
+Big Lots Stores,Walmart,57.542857142857144,35
+JCPenney,Walmart,57.46153846153846,13
+Cracker Barrel,Walmart,57.42857142857143,14
+Taco Bueno,Walmart,57.390625,64
+Party City,Walmart,57.333333333333336,24
+Firehouse Subs,Walmart,57.333333333333336,51
+EZPAWN,Walmart,57.333333333333336,6
+Gulf Oil,Walmart,57.333333333333336,6
+Rocket Fizz,Walmart,57.333333333333336,3
+Corner Bakery Cafe,Chick-fil-A,57.3,10
+HTeaO,Walmart,57.25,12
+Texas Family Fitness,Chick-fil-A,57.25,4
+Sleep Inn,Walmart,57.25,4
+First Cash Pawn,Walmart,57.2,35
+Shoe Carnival,Walmart,57.18181818181818,11
+Pei Wei Asian Diner,Walmart,57.15384615384615,26
+Discount Tire,Walmart,57.13636363636363,66
+Corner Bakery Cafe,Walmart,57.111111111111114,9
+MOD Pizza,Walmart,57.0,13
+MAACO,Taco Bell,57.0,3
+IHOP,Walmart,57.0,59
+Clothes Mentor,Walmart,57.0,5
+The Salvation Army,Walmart,57.0,3
+LabCorp,Walmart,57.0,16
+EarthWise Pet Supply,Walmart,57.0,3
+Murco Wall,7-Eleven,57.0,6
+Club4Fitness,Walmart,57.0,7
+FleetPride,QuikTrip,57.0,4
+Chevron,Walmart,56.96534653465346,202
+El Pollo Loco,Walmart,56.916666666666664,12
+Waffle House,Walmart,56.888888888888886,63
+Urban Air Trampoline Park,Walmart,56.875,16
+Relax and Wax,Walmart,56.857142857142854,7
+Exxon Mobil,Baylor Scott & White Health,56.75,4
+Cold Stone Creamery,Walmart,56.69230769230769,13
+Bar Louie,Walmart,56.666666666666664,3
+EarthWise Pet Supply,Kroger,56.666666666666664,3
+Movie Tavern by Marcus,Whataburger,56.666666666666664,3
+Northern Tool + Equipment,The Home Depot,56.666666666666664,3
+Rent A Wheel,Walmart,56.57142857142857,7
+Old Navy,Walmart,56.56,25
+Salad and Go,Walmart,56.5531914893617,47
+Advance Auto Parts,Walmart,56.5,28
+WB Liquors & Wine,Walmart,56.5,4
+Albertsons,Walmart,56.483870967741936,31
+Foot Locker,Walmart,56.421052631578945,19
+Midas,Walmart,56.333333333333336,12
+Mardel,Walmart,56.333333333333336,6
+Cinnaholic,Walmart,56.333333333333336,6
+Jollibee,Walmart,56.333333333333336,3
+Poolwerx,Walmart,56.333333333333336,3
+White Cap,7-Eleven,56.3,10
+Fiesta Mart,Walmart,56.2962962962963,27
+Kwik Kar,Walmart,56.285714285714285,14
+Bath & Body Works,Walmart,56.256410256410255,39
+CEFCO,QuikTrip,56.25,4
+Boost Mobile,QuikTrip,56.25,8
+Famous Footwear,Walmart,56.23809523809524,21
+T.J. Maxx,Walmart,56.23809523809524,21
+maurices,Walmart,56.22222222222222,9
+Yogurtland,Target,56.2,5
+Taco Cabana,Walmart,56.13513513513514,37
+Floor and Decor,The Home Depot,56.083333333333336,12
+Mattress Firm,Walmart,56.041666666666664,24
+H&R Block,Walmart,56.0,3
+Finish Line,Walmart,56.0,8
+Pluckers Wing Bar,Walmart,56.0,6
+Pep Boys,Walmart,55.88235294117647,17
+Texaco,Walmart,55.83673469387755,147
+Pro Cuts,Walmart,55.833333333333336,6
+Boot Barn,Walmart,55.8125,16
+Lane Bryant,Walmart,55.785714285714285,14
+Affordable Dentures,Walmart,55.77777777777778,9
+Merle Norman Cosmetics,Kroger,55.76923076923077,13
+Evereve,Target,55.75,4
+La Quinta Inns & Suites,Walmart,55.7,30
+Sweet Frog,Walmart,55.7,10
+AAMCO Transmissions,Shell Oil,55.666666666666664,3
+Caliber Auto Care,Murphy USA,55.666666666666664,3
+FASTSIGNS,QuikTrip,55.666666666666664,6
+Christian Brothers Automotive,Kroger Fuel Center,55.666666666666664,3
+StretchLab,Circle K,55.666666666666664,3
+Jefferson Dental Clinics (JDC),Walmart,55.65,20
+Swig,Target,55.6,10
+Skechers,Walmart,55.526315789473685,19
+Chick-fil-A,Walmart,55.51908396946565,131
+CityVet,Kroger,55.5,14
+Cash America,Walmart,55.5,4
+Michael Kors,Walmart,55.5,6
+Penske Truck Rental,Chick-fil-A,55.5,12
+Anytime Fitness,Walmart,55.44736842105263,38
+Nothing Bundt Cakes,Walmart,55.38461538461539,26
+RaceTrac,Walmart,55.34862385321101,109
+Boston Market,Walmart,55.333333333333336,3
+Microtel Inn and Suites,Walmart,55.333333333333336,3
+Walgreens,Walmart,55.32608695652174,184
+Chevrolet,Walmart,55.21052631578947,19
+Trek Bicycle,Target,55.2,5
+Tropical Smoothie Café,Walmart,55.15625,32
+Ewing,QuikTrip,55.142857142857146,7
+Harbor Freight Tools,Walmart,55.095238095238095,21
+H-E-B,Walmart,55.09090909090909,11
+Olive Garden,Walmart,55.074074074074076,27
+Marshalls,Walmart,55.035714285714285,28
+MedExpress Urgent Care,Walmart,55.0,5
+Rusty Taco,Chick-fil-A,55.0,6
+Columbia Sportswear,Walmart,55.0,6
+Altitude Trampoline Parks,Walmart,55.0,4
+Kid Care Pediatrics,Chick-fil-A,55.0,3
+Budget Host,7-Eleven,55.0,3
+Southern Tire Mart (STM),Walmart,55.0,3
+Ford Motor Company,Walmart,54.94444444444444,18
+Quality Inn,Walmart,54.9375,16
+Red Roof Inn,Walmart,54.86666666666667,15
+Smoothie King,Walmart,54.85526315789474,76
+MoneyPass ATM,7-Eleven,54.833333333333336,6
+Candlewood Suites,Walmart,54.833333333333336,6
+SOI Brow Threading,Chick-fil-A,54.8125,16
+Extra Space Storage,Walmart,54.806451612903224,93
+Burn Boot Camp,Kroger,54.8,5
+Earthbound Trading Co.,Walmart,54.77777777777778,9
+The Joint,Walmart,54.77142857142857,35
+Starbucks,Walmart,54.75354107648725,353
+Dog Haus,Walmart,54.75,4
+DSW (Designer Shoe Warehouse),Walmart,54.733333333333334,15
+AEG Vision,Walmart,54.72727272727273,11
+Cellular Sales,Walmart,54.714285714285715,7
+Penske Truck Rental,The Home Depot,54.666666666666664,9
+Crumbl Cookies,Whataburger,54.666666666666664,3
+Circle K,Walmart,54.550561797752806,89
+Genghis Grill,Walmart,54.54545454545455,11
+Academy Sports + Outdoors,Walmart,54.52173913043478,23
+Café Brazil,Walmart,54.5,6
+MinuteClinic,Walmart,54.46153846153846,26
+Merle Norman Cosmetics,Walmart,54.30769230769231,13
+Holiday Inn,Walmart,54.3,10
+Pie Five Pizza Co,Walmart,54.285714285714285,7
+InMotion,Walmart,54.285714285714285,7
+Christian Brothers Automotive,Chick-fil-A,54.25,4
+Smoothie Factory + Kitchen,QuikTrip,54.2,5
+SecurCare Self Storage,Walmart,54.2,5
+HomeGoods,Walmart,54.1764705882353,17
+Exxon Mobil,Optimum,54.166666666666664,6
+Ashley Furniture HomeStore,Walmart,54.166666666666664,6
+RaceWay,Walmart,54.0,15
+Pizza Inn,Walmart,54.0,6
+TGI Fridays,Walmart,54.0,13
+Red Mango,Walmart,54.0,3
+CrossFit,Kroger,54.0,4
+YMCA,Chick-fil-A,54.0,8
+PostalAnnex+,Walmart,54.0,3
+Another Broken Egg Cafe,Walmart,54.0,3
+SecurCare Self Storage,Tom Thumb Pharmacy,54.0,3
+Sam Moon,Walmart,54.0,4
+WinCo Foods,Walmart,53.9,10
+Sprouts Farmers Market,Walmart,53.81481481481482,27
+CityVet,Chick-fil-A,53.8125,16
+ULTA Beauty,Walmart,53.80952380952381,42
+LIDS,Walmart,53.76,25
+Vitality Bowls,Target,53.714285714285715,7
+Caliber Auto Care,Dollar General,53.666666666666664,3
+LUSH,Walmart,53.666666666666664,3
+Texas Tool Traders,QuikTrip,53.666666666666664,6
+Infiniti,Kroger,53.6,5
+CareNow,Walmart,53.583333333333336,36
+Journeys,Walmart,53.53333333333333,15
+Kolache Factory,Walmart,53.5,4
+Once Upon a Child,Walmart,53.5,8
+Urban Outfitters,Target,53.5,4
+Neiman Marcus,Walmart,53.5,4
+Target,Walmart,53.4375,48
+Staples,Walmart,53.42857142857143,14
+Chicken Salad Chick,Kroger,53.333333333333336,6
+Vera Bradley,Walmart,53.333333333333336,6
+H&M (Hennes & Mauritz),Walmart,53.333333333333336,3
+Palm Beach Tan,Walmart,53.294117647058826,17
+Rally House,Walmart,53.285714285714285,14
+Ewing,The Home Depot,53.285714285714285,7
+Vitality Bowls,Walmart,53.285714285714285,7
+CubeSmart,Walmart,53.282051282051285,39
+Mobil,El Río Grande,53.25,4
+Petco,Walmart,53.2,40
+Orangetheory Fitness,Starbucks,53.15384615384615,13
+PetSmart,Walmart,53.13636363636363,44
+RaceWay,QuikTrip,53.13333333333333,15
+Sherwin-Williams,Walmart,53.074074074074076,54
+Champs Sports,Walmart,53.06666666666667,15
+Potato Corner,Walmart,53.0,3
+Madewell,Target,53.0,4
+Pigtails & Crewcuts,Kroger,53.0,4
+Vitality Bowls,Kroger,53.0,7
+,7-Eleven,53.0,3
+7-Eleven,Walmart,52.917307692307695,520
+La Madeleine,Walmart,52.90909090909091,22
+Chipotle Mexican Grill,Walmart,52.904347826086955,115
+CVS,Walmart,52.90047393364929,211
+Sunbelt Rentals,QuikTrip,52.875,16
+[],Walmart,52.875,8
+Adam and Eve,Walmart,52.8,5
+Steve Madden,Walmart,52.8,5
+Mazda,Walmart,52.8,5
+Lupe Tortilla,Walmart,52.75,4
+Costa Vida,Chick-fil-A,52.75,4
+Cotton On,Target,52.75,4
+Cowboy Chicken,Walmart,52.75,8
+Pappadeaux Seafood Kitchen,Walmart,52.72727272727273,11
+MyEyeDr.,Walmart,52.714285714285715,21
+54th Street,Walmart,52.714285714285715,7
+Mobil,Kroger,52.69230769230769,13
+MOOYAH,Walmart,52.69230769230769,13
+Lazy Dog Restaurant & Bar,Walmart,52.666666666666664,6
+Sleep Number,Wingstop,52.666666666666664,3
+Eagle Transmission,Walmart,52.63636363636363,11
+Swig,Chick-fil-A,52.6,10
+SiteOne Landscape Supply,QuikTrip,52.6,5
+Home Zone Furniture,Kroger,52.6,5
+Budget Rent A Car,Walmart,52.583333333333336,12
+Golden Corral,Walmart,52.57142857142857,7
+Super Star Car Wash,Walmart,52.55555555555556,18
+Hallmark Cards,Walmart,52.54545454545455,11
+Banter by Piercing Pagoda,Walmart,52.5,6
+Express Oil Change,Walmart,52.5,4
+Pure Barre,Market Street,52.5,4
+Hertz,Walmart,52.5,8
+Aloft Hotels,Walmart,52.5,10
+AMF,Walmart,52.5,4
+SecurCare Self Storage,Chick-fil-A,52.5,4
+On The Border,Walmart,52.470588235294116,17
+Pet Supplies Plus,Walmart,52.432432432432435,37
+LongHorn Steakhouse,Walmart,52.4,5
+Mazda,7-Eleven,52.4,5
+Penske Truck Rental,RaceTrac,52.38461538461539,13
+Nissan,Walmart,52.333333333333336,15
+Texas Family Fitness,Walmart,52.333333333333336,6
+Rush Bowls,Target,52.333333333333336,3
+Maple Street Biscuit Company,Kroger,52.333333333333336,3
+Tom Thumb Pharmacy,Walmart,52.30769230769231,13
+E-Z Mart,QuikTrip,52.294117647058826,17
+Orangetheory Fitness,Chick-fil-A,52.23076923076923,13
+Panera Bread,Walmart,52.228070175438596,57
+Cricket Wireless,7-Eleven,52.2,25
+Verizon Wireless,Walmart,52.166666666666664,18
+Chicken Salad Chick,Chick-fil-A,52.166666666666664,6
+Great American Cookies,Walmart,52.142857142857146,14
+SecurCare Self Storage,Kroger,52.142857142857146,7

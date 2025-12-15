@@ -1,0 +1,1209 @@
+{
+  "weights": {
+    "pagerank": 0.2,
+    "authority": 0.2,
+    "closeness": 0.15,
+    "betweenness": 0.15,
+    "spending_potential": 0.15,
+    "traffic_potential": 0.15
+  },
+  "top_sites_by_category": {
+    "Restaurants and Other Eating Places": [
+      {
+        "rank": 1,
+        "location": "Chick-fil-A",
+        "brand": "Chick-fil-A",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.37840132096015566,
+        "lat": 32.680032,
+        "lon": -97.129364
+      },
+      {
+        "rank": 2,
+        "location": "Whataburger",
+        "brand": "Whataburger",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.30672142824952336,
+        "lat": 32.687773,
+        "lon": -97.130021
+      },
+      {
+        "rank": 3,
+        "location": "Sonic",
+        "brand": "Sonic",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.2675273691523063,
+        "lat": 32.689465,
+        "lon": -97.115481
+      },
+      {
+        "rank": 4,
+        "location": "Jack in the Box",
+        "brand": "Jack in the Box",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.25986818396805944,
+        "lat": 32.686408,
+        "lon": -97.130971
+      },
+      {
+        "rank": 5,
+        "location": "Starbucks",
+        "brand": "Starbucks",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.24895128171917963,
+        "lat": 32.679158,
+        "lon": -97.129185
+      },
+      {
+        "rank": 6,
+        "location": "Burger King",
+        "brand": "Burger King",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.24873925241298073,
+        "lat": 32.689769,
+        "lon": -97.115581
+      },
+      {
+        "rank": 7,
+        "location": "Popeyes Louisiana Kitchen",
+        "brand": "Popeyes Louisiana Kitchen",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.24423397867771574,
+        "lat": 32.679807,
+        "lon": -97.129482
+      },
+      {
+        "rank": 8,
+        "location": "Panda Express",
+        "brand": "Panda Express",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.24300270172518912,
+        "lat": 32.679819,
+        "lon": -97.12941
+      },
+      {
+        "rank": 9,
+        "location": "Whataburger",
+        "brand": "Whataburger",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.23611971509052032,
+        "lat": 32.680226,
+        "lon": -97.094092
+      },
+      {
+        "rank": 10,
+        "location": "The Cheesecake Factory",
+        "brand": "The Cheesecake Factory",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.23156637011313025,
+        "lat": 32.679521,
+        "lon": -97.130651
+      }
+    ],
+    "Gasoline Stations": [
+      {
+        "rank": 1,
+        "location": "Road Ranger",
+        "brand": "Road Ranger",
+        "city": "Milford",
+        "county": "Ellis County",
+        "score": 0.3890544941899399,
+        "lat": 32.133141,
+        "lon": -96.952757
+      },
+      {
+        "rank": 2,
+        "location": "Shell Oil",
+        "brand": "Shell Oil",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.3487534410892196,
+        "lat": 32.669859,
+        "lon": -97.115367
+      },
+      {
+        "rank": 3,
+        "location": "QuikTrip",
+        "brand": "QuikTrip",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.3148836411340057,
+        "lat": 32.688809,
+        "lon": -97.115465
+      },
+      {
+        "rank": 4,
+        "location": "CEFCO",
+        "brand": "CEFCO",
+        "city": "Forney",
+        "county": "Rockwall County",
+        "score": 0.27933423763173226,
+        "lat": 32.757878,
+        "lon": -96.46607
+      },
+      {
+        "rank": 5,
+        "location": "RaceTrac",
+        "brand": "RaceTrac",
+        "city": "North Richland Hills",
+        "county": "Tarrant County",
+        "score": 0.27758868009481097,
+        "lat": 32.838045,
+        "lon": -97.213515
+      },
+      {
+        "rank": 6,
+        "location": "RaceTrac",
+        "brand": "RaceTrac",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.26780896343523675,
+        "lat": 32.691352,
+        "lon": -97.129501
+      },
+      {
+        "rank": 7,
+        "location": "CEFCO",
+        "brand": "CEFCO",
+        "city": "Godley",
+        "county": "Johnson County",
+        "score": 0.24774163306224198,
+        "lat": 32.451964,
+        "lon": -97.53882
+      },
+      {
+        "rank": 8,
+        "location": "Murphy USA",
+        "brand": "Murphy USA",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.2456765692897322,
+        "lat": 32.846742,
+        "lon": -97.185754
+      },
+      {
+        "rank": 9,
+        "location": "Pilot Flying J",
+        "brand": "Pilot Flying J",
+        "city": "Grand Prairie",
+        "county": "Dallas County",
+        "score": 0.2408366041292267,
+        "lat": 32.801909,
+        "lon": -97.030395
+      },
+      {
+        "rank": 10,
+        "location": "QuikTrip",
+        "brand": "QuikTrip",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.2314699707725217,
+        "lat": 32.840335,
+        "lon": -97.185618
+      }
+    ],
+    "General Merchandise Stores, including Warehouse Clubs and Supercenters": [
+      {
+        "rank": 1,
+        "location": "Target",
+        "brand": "Target",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.4393866617802026,
+        "lat": 32.684007,
+        "lon": -97.136258
+      },
+      {
+        "rank": 2,
+        "location": "Walmart Supercenter",
+        "brand": "Walmart",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.4060061932584067,
+        "lat": 32.668696,
+        "lon": -97.1319
+      },
+      {
+        "rank": 3,
+        "location": "Costco",
+        "brand": "Costco",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.3350512597384764,
+        "lat": 32.6833,
+        "lon": -97.112547
+      },
+      {
+        "rank": 4,
+        "location": "Costco",
+        "brand": "Costco",
+        "city": "Southlake",
+        "county": "Tarrant County",
+        "score": 0.31226646330645047,
+        "lat": 32.94114,
+        "lon": -97.112173
+      },
+      {
+        "rank": 5,
+        "location": "Target",
+        "brand": "Target",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.29709584525880106,
+        "lat": 32.83658,
+        "lon": -97.183287
+      },
+      {
+        "rank": 6,
+        "location": "Walmart Supercenter",
+        "brand": "Walmart",
+        "city": "Grapevine",
+        "county": "Tarrant County",
+        "score": 0.2630765257820318,
+        "lat": 32.930233,
+        "lon": -97.101385
+      },
+      {
+        "rank": 7,
+        "location": "Target",
+        "brand": "Target",
+        "city": "Grapevine",
+        "county": "Tarrant County",
+        "score": 0.2507722759039068,
+        "lat": 32.930716,
+        "lon": -97.089095
+      },
+      {
+        "rank": 8,
+        "location": "Dollar Tree",
+        "brand": "Dollar Tree",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.23832043364783698,
+        "lat": 32.671793,
+        "lon": -97.138314
+      },
+      {
+        "rank": 9,
+        "location": "Walmart Supercenter",
+        "brand": "Walmart",
+        "city": "Irving",
+        "county": "Dallas County",
+        "score": 0.22944401666240927,
+        "lat": 32.835076,
+        "lon": -97.006754
+      },
+      {
+        "rank": 10,
+        "location": "Five Below",
+        "brand": "Five Below",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.22702713286182225,
+        "lat": 32.682009,
+        "lon": -97.110741
+      }
+    ],
+    "Grocery Stores": [
+      {
+        "rank": 1,
+        "location": "Kroger",
+        "brand": "Kroger",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.6746664827703368,
+        "lat": 32.822669,
+        "lon": -97.159128
+      },
+      {
+        "rank": 2,
+        "location": "H-E-B",
+        "brand": "H-E-B",
+        "city": "Fort Worth",
+        "county": "Tarrant County",
+        "score": 0.4107443667419739,
+        "lat": 32.915231,
+        "lon": -97.307652
+      },
+      {
+        "rank": 3,
+        "location": "H-E-B",
+        "brand": "H-E-B",
+        "city": "Plano",
+        "county": "Collin County",
+        "score": 0.40947325307846144,
+        "lat": 33.055333,
+        "lon": -96.797724
+      },
+      {
+        "rank": 4,
+        "location": "Kroger",
+        "brand": "Kroger",
+        "city": "Addison",
+        "county": "Dallas County",
+        "score": 0.33694643715725325,
+        "lat": 32.950631,
+        "lon": -96.852723
+      },
+      {
+        "rank": 5,
+        "location": "H-E-B",
+        "brand": "H-E-B",
+        "city": "Mansfield",
+        "county": "Tarrant County",
+        "score": 0.3243081234618294,
+        "lat": 32.568383,
+        "lon": -97.11444
+      },
+      {
+        "rank": 6,
+        "location": "7-Eleven",
+        "brand": "7-Eleven",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.3106221214915889,
+        "lat": 32.677227,
+        "lon": -97.11537
+      },
+      {
+        "rank": 7,
+        "location": "Kroger",
+        "brand": "Kroger",
+        "city": "Duncanville",
+        "county": "Dallas County",
+        "score": 0.2709524582772146,
+        "lat": 32.660689,
+        "lon": -96.909166
+      },
+      {
+        "rank": 8,
+        "location": "7-Eleven",
+        "brand": "7-Eleven",
+        "city": "North Richland Hills",
+        "county": "Tarrant County",
+        "score": 0.25125369270093445,
+        "lat": 32.845805,
+        "lon": -97.198818
+      },
+      {
+        "rank": 9,
+        "location": "Kroger",
+        "brand": "Kroger",
+        "city": "Garland",
+        "county": "Dallas County",
+        "score": 0.24968593647896375,
+        "lat": 32.914553,
+        "lon": -96.65012
+      },
+      {
+        "rank": 10,
+        "location": "Kroger",
+        "brand": "Kroger",
+        "city": "Southlake",
+        "county": "Tarrant County",
+        "score": 0.24525870744724518,
+        "lat": 32.942866,
+        "lon": -97.121564
+      }
+    ],
+    "Health and Personal Care Stores": [
+      {
+        "rank": 1,
+        "location": "CVS",
+        "brand": "CVS",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.29919044538975614,
+        "lat": 32.690989,
+        "lon": -97.097026
+      },
+      {
+        "rank": 2,
+        "location": "Walgreens",
+        "brand": "Walgreens",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.26434030749600906,
+        "lat": 32.690486,
+        "lon": -97.115575
+      },
+      {
+        "rank": 3,
+        "location": "Bath & Body Works",
+        "brand": "Bath & Body Works",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.22868329785445288,
+        "lat": 32.679469,
+        "lon": -97.130016
+      },
+      {
+        "rank": 4,
+        "location": "ULTA Beauty",
+        "brand": "ULTA Beauty",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.2241191337275838,
+        "lat": 32.680125,
+        "lon": -97.111856
+      },
+      {
+        "rank": 5,
+        "location": "Walgreens",
+        "brand": "Walgreens",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.19945177093664307,
+        "lat": 32.834493,
+        "lon": -97.185635
+      },
+      {
+        "rank": 6,
+        "location": "Bath & Body Works",
+        "brand": "Bath & Body Works",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.19176043489442682,
+        "lat": 32.680813,
+        "lon": -97.109817
+      },
+      {
+        "rank": 7,
+        "location": "CVS",
+        "brand": "CVS",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.191175522681167,
+        "lat": 32.833338,
+        "lon": -97.186946
+      },
+      {
+        "rank": 8,
+        "location": "Oakley",
+        "brand": "Oakley",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.18992160582755027,
+        "lat": 32.680059,
+        "lon": -97.130052
+      },
+      {
+        "rank": 9,
+        "location": "Walgreens",
+        "brand": "Walgreens",
+        "city": "Grapevine",
+        "county": "Tarrant County",
+        "score": 0.18807519621653407,
+        "lat": 32.94171,
+        "lon": -97.085254
+      },
+      {
+        "rank": 10,
+        "location": "Perfumania",
+        "brand": "Perfumania",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.17576663154806793,
+        "lat": 32.679177,
+        "lon": -97.129084
+      }
+    ],
+    "Clothing Stores": [
+      {
+        "rank": 1,
+        "location": "Old Navy",
+        "brand": "Old Navy",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.23213276865788246,
+        "lat": 32.680669,
+        "lon": -97.111912
+      },
+      {
+        "rank": 2,
+        "location": "American Eagle Store Parks At Arlington",
+        "brand": "American Eagle Outfitters",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.22877571737064406,
+        "lat": 32.679773,
+        "lon": -97.130198
+      },
+      {
+        "rank": 3,
+        "location": "Burlington",
+        "brand": "Burlington",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.2275224314190501,
+        "lat": 32.680126,
+        "lon": -97.132922
+      },
+      {
+        "rank": 4,
+        "location": "Nordstrom Rack",
+        "brand": "Nordstrom Rack",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.2197855729960676,
+        "lat": 32.678699,
+        "lon": -97.128248
+      },
+      {
+        "rank": 5,
+        "location": "Forever 21",
+        "brand": "Forever 21",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.20579102605565777,
+        "lat": 32.680879,
+        "lon": -97.129862
+      },
+      {
+        "rank": 6,
+        "location": "Charlotte Russe",
+        "brand": "Charlotte Russe",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.20292084252107812,
+        "lat": 32.679817,
+        "lon": -97.129356
+      },
+      {
+        "rank": 7,
+        "location": "lululemon athletica",
+        "brand": "lululemon athletica",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.20195670975917804,
+        "lat": 32.681101,
+        "lon": -97.109731
+      },
+      {
+        "rank": 8,
+        "location": "Hollister",
+        "brand": "Hollister",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.20093962225688827,
+        "lat": 32.679951,
+        "lon": -97.129253
+      },
+      {
+        "rank": 9,
+        "location": "Hot Topic",
+        "brand": "Hot Topic",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.19824263187449076,
+        "lat": 32.679472,
+        "lon": -97.129786
+      },
+      {
+        "rank": 10,
+        "location": "A\u00e9ropostale",
+        "brand": "A\u00e9ropostale",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.19682561309383342,
+        "lat": 32.679926,
+        "lon": -97.129875
+      }
+    ],
+    "Personal Care Services": [
+      {
+        "rank": 1,
+        "location": "Great Clips",
+        "brand": "Great Clips",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.18953268122264896,
+        "lat": 32.681881,
+        "lon": -97.113284
+      },
+      {
+        "rank": 2,
+        "location": "Massage Envy",
+        "brand": "Massage Envy",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.16664732606351843,
+        "lat": 32.681149,
+        "lon": -97.110033
+      },
+      {
+        "rank": 3,
+        "location": "Knockouts",
+        "brand": "Knockouts",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.1564646630573801,
+        "lat": 32.672666,
+        "lon": -97.115537
+      },
+      {
+        "rank": 4,
+        "location": "Regal Nails Salon & Spa",
+        "brand": "Regal Nails Salon & Spa",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.14668080344810036,
+        "lat": 32.66872,
+        "lon": -97.131838
+      },
+      {
+        "rank": 5,
+        "location": "Great Clips",
+        "brand": "Great Clips",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.1340102790622875,
+        "lat": 32.857029,
+        "lon": -97.18365
+      },
+      {
+        "rank": 6,
+        "location": "Supercuts",
+        "brand": "Supercuts",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.13346114957324462,
+        "lat": 32.651278,
+        "lon": -97.135954
+      },
+      {
+        "rank": 7,
+        "location": "Great Clips",
+        "brand": "Great Clips",
+        "city": "Pantego",
+        "county": "Tarrant County",
+        "score": 0.13308989445040495,
+        "lat": 32.720784,
+        "lon": -97.150391
+      },
+      {
+        "rank": 8,
+        "location": "Great Clips",
+        "brand": "Great Clips",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.12753201776423292,
+        "lat": 32.762893,
+        "lon": -97.118899
+      },
+      {
+        "rank": 9,
+        "location": "European Wax Center (EWC)",
+        "brand": "European Wax Center (EWC)",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.12180556125177164,
+        "lat": 32.766863,
+        "lon": -97.098433
+      },
+      {
+        "rank": 10,
+        "location": "Great Clips",
+        "brand": "Great Clips",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.11537019091354259,
+        "lat": 32.835864,
+        "lon": -97.185762
+      }
+    ],
+    "Traveler Accommodation": [
+      {
+        "rank": 1,
+        "location": "Quality Inn",
+        "brand": "Quality Inn",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.14424088585144293,
+        "lat": 32.680111,
+        "lon": -97.113412
+      },
+      {
+        "rank": 2,
+        "location": "Gaylord Hotels",
+        "brand": "Gaylord Hotels",
+        "city": "Grapevine",
+        "county": "Denton County",
+        "score": 0.14014521293479137,
+        "lat": 32.957037,
+        "lon": -97.065213
+      },
+      {
+        "rank": 3,
+        "location": "InTown Suites",
+        "brand": "InTown Suites",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.11477648487037352,
+        "lat": 32.701912,
+        "lon": -97.119573
+      },
+      {
+        "rank": 4,
+        "location": "Courtyard Dallas Arlington Entertainment District",
+        "brand": "Courtyard by Marriott",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.10879762914058723,
+        "lat": 32.757703,
+        "lon": -97.089292
+      },
+      {
+        "rank": 5,
+        "location": "Crowne Plaza Hotels and Resorts",
+        "brand": "Crowne Plaza Hotels and Resorts",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.10583218787987078,
+        "lat": 32.760679,
+        "lon": -97.056412
+      },
+      {
+        "rank": 6,
+        "location": "Sheraton Hotels & Resorts",
+        "brand": "Sheraton Hotels & Resorts",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.10365230902970725,
+        "lat": 32.757007,
+        "lon": -97.081869
+      },
+      {
+        "rank": 7,
+        "location": "Americas Best Value Inn",
+        "brand": "Americas Best Value Inn",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.10290376282260476,
+        "lat": 32.709747,
+        "lon": -97.079274
+      },
+      {
+        "rank": 8,
+        "location": "Hilton Garden Inn",
+        "brand": "Hilton Garden Inn",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.10226215284435425,
+        "lat": 32.841732,
+        "lon": -97.192068
+      },
+      {
+        "rank": 9,
+        "location": "Candlewood Suites",
+        "brand": "Candlewood Suites",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.10110724683557613,
+        "lat": 32.844158,
+        "lon": -97.187471
+      },
+      {
+        "rank": 10,
+        "location": "Comfort Suites",
+        "brand": "Comfort Suites",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.10015561235381074,
+        "lat": 32.758708,
+        "lon": -97.110113
+      }
+    ],
+    "Automotive Parts, Accessories, and Tire Stores": [
+      {
+        "rank": 1,
+        "location": "AutoZone",
+        "brand": "AutoZone",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.1956124406805316,
+        "lat": 32.685369,
+        "lon": -97.135051
+      },
+      {
+        "rank": 2,
+        "location": "Firestone Complete Auto Care",
+        "brand": "Firestone Complete Auto Care",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.1844453048195778,
+        "lat": 32.708502,
+        "lon": -97.137333
+      },
+      {
+        "rank": 3,
+        "location": "Batteries Plus Bulbs",
+        "brand": "Batteries Plus Bulbs",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.18000775151714157,
+        "lat": 32.689994,
+        "lon": -97.129956
+      },
+      {
+        "rank": 4,
+        "location": "AutoZone",
+        "brand": "AutoZone",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.15427653187594065,
+        "lat": 32.692124,
+        "lon": -97.081058
+      },
+      {
+        "rank": 5,
+        "location": "Discount Tire",
+        "brand": "Discount Tire",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.15240562879802236,
+        "lat": 32.74733,
+        "lon": -97.097772
+      },
+      {
+        "rank": 6,
+        "location": "AutoZone",
+        "brand": "AutoZone",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.14812341248964353,
+        "lat": 32.709637,
+        "lon": -97.114218
+      },
+      {
+        "rank": 7,
+        "location": "Discount Tire",
+        "brand": "Discount Tire",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.14554689420667796,
+        "lat": 32.685418,
+        "lon": -97.132418
+      },
+      {
+        "rank": 8,
+        "location": "AutoZone",
+        "brand": "AutoZone",
+        "city": "Hurst",
+        "county": "Tarrant County",
+        "score": 0.1452584169227637,
+        "lat": 32.82403,
+        "lon": -97.171004
+      },
+      {
+        "rank": 9,
+        "location": "AutoZone",
+        "brand": "AutoZone",
+        "city": "Dwg",
+        "county": "Tarrant County",
+        "score": 0.1437367528817554,
+        "lat": 32.710214,
+        "lon": -97.151757
+      },
+      {
+        "rank": 10,
+        "location": "CARQUEST Auto Parts",
+        "brand": "CARQUEST Auto Parts",
+        "city": "Terrell",
+        "county": "Kaufman County",
+        "score": 0.13927157624291314,
+        "lat": 32.735272,
+        "lon": -96.264614
+      }
+    ],
+    "Automotive Repair and Maintenance": [
+      {
+        "rank": 1,
+        "location": "Jiffy Lube",
+        "brand": "Jiffy Lube",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.18384536775634405,
+        "lat": 32.669514,
+        "lon": -97.115469
+      },
+      {
+        "rank": 2,
+        "location": "Caliber Collision",
+        "brand": "Caliber Collision",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.17254945739876398,
+        "lat": 32.690719,
+        "lon": -97.13046
+      },
+      {
+        "rank": 3,
+        "location": "Jiffy Lube",
+        "brand": "Jiffy Lube",
+        "city": "Pantego",
+        "county": "Tarrant County",
+        "score": 0.15237831301113694,
+        "lat": 32.709878,
+        "lon": -97.142458
+      },
+      {
+        "rank": 4,
+        "location": "Take 5 Car Wash",
+        "brand": "Take 5 Car Wash",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.13402004955603544,
+        "lat": 32.714482,
+        "lon": -97.11498
+      },
+      {
+        "rank": 5,
+        "location": "Midas",
+        "brand": "Midas",
+        "city": "Dwg",
+        "county": "Tarrant County",
+        "score": 0.13359476509431414,
+        "lat": 32.709914,
+        "lon": -97.156911
+      },
+      {
+        "rank": 6,
+        "location": "Super Star Car Wash",
+        "brand": "Super Star Car Wash",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.13313540745637006,
+        "lat": 32.700938,
+        "lon": -97.122553
+      },
+      {
+        "rank": 7,
+        "location": "Jiffy Lube",
+        "brand": "Jiffy Lube",
+        "city": "Arlington",
+        "county": "Tarrant County",
+        "score": 0.1295536614795155,
+        "lat": 32.719148,
+        "lon": -97.114305
+      },
+      {
+        "rank": 8,
+        "location": "Midas",
+        "brand": "Midas",
+        "city": "North Richland Hills",
+        "county": "Tarrant County",
+        "score": 0.12571133842920346,
+        "lat": 32.827058,
+        "lon": -97.222821
+      },
+      {
+        "rank": 9,
+        "location": "AAMCO Transmissions",
+        "brand": "AAMCO Transmissions",
+        "city": "Pantego",
+        "county": "Tarrant County",
+        "score": 0.11852059551812386,
+        "lat": 32.7092,
+        "lon": -97.145311
+      },
+      {
+        "rank": 10,
+        "location": "Caliber Collision",
+        "brand": "Caliber Collision",
+        "city": "Bedford",
+        "county": "Tarrant County",
+        "score": 0.11639766651670275,
+        "lat": 32.837517,
+        "lon": -97.161798
+      }
+    ]
+  },
+  "top_overall": [
+    {
+      "LOCATION_NAME": "Kroger",
+      "BRAND_NAME": "Kroger",
+      "CITY": "Hurst",
+      "county_name": "Tarrant County",
+      "site_score": 0.6746664827703368
+    },
+    {
+      "LOCATION_NAME": "Target",
+      "BRAND_NAME": "Target",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.4393866617802026
+    },
+    {
+      "LOCATION_NAME": "H-E-B",
+      "BRAND_NAME": "H-E-B",
+      "CITY": "Fort Worth",
+      "county_name": "Tarrant County",
+      "site_score": 0.4107443667419739
+    },
+    {
+      "LOCATION_NAME": "H-E-B",
+      "BRAND_NAME": "H-E-B",
+      "CITY": "Plano",
+      "county_name": "Collin County",
+      "site_score": 0.40947325307846144
+    },
+    {
+      "LOCATION_NAME": "Walmart Supercenter",
+      "BRAND_NAME": "Walmart",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.4060061932584067
+    },
+    {
+      "LOCATION_NAME": "Road Ranger",
+      "BRAND_NAME": "Road Ranger",
+      "CITY": "Milford",
+      "county_name": "Ellis County",
+      "site_score": 0.3890544941899399
+    },
+    {
+      "LOCATION_NAME": "Chick-fil-A",
+      "BRAND_NAME": "Chick-fil-A",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.37840132096015566
+    },
+    {
+      "LOCATION_NAME": "Shell Oil",
+      "BRAND_NAME": "Shell Oil",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.3487534410892196
+    },
+    {
+      "LOCATION_NAME": "Apple Retail Store",
+      "BRAND_NAME": "Apple Retail Store",
+      "CITY": "Southlake",
+      "county_name": "Tarrant County",
+      "site_score": 0.3462540606569109
+    },
+    {
+      "LOCATION_NAME": "Kroger",
+      "BRAND_NAME": "Kroger",
+      "CITY": "Addison",
+      "county_name": "Dallas County",
+      "site_score": 0.33694643715725325
+    },
+    {
+      "LOCATION_NAME": "Apple Retail Store",
+      "BRAND_NAME": "Apple Retail Store",
+      "CITY": "Fort Worth",
+      "county_name": "Tarrant County",
+      "site_score": 0.3354952203619934
+    },
+    {
+      "LOCATION_NAME": "Costco",
+      "BRAND_NAME": "Costco",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.3350512597384764
+    },
+    {
+      "LOCATION_NAME": "H-E-B",
+      "BRAND_NAME": "H-E-B",
+      "CITY": "Mansfield",
+      "county_name": "Tarrant County",
+      "site_score": 0.3243081234618294
+    },
+    {
+      "LOCATION_NAME": "QuikTrip",
+      "BRAND_NAME": "QuikTrip",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.3148836411340057
+    },
+    {
+      "LOCATION_NAME": "Costco",
+      "BRAND_NAME": "Costco",
+      "CITY": "Southlake",
+      "county_name": "Tarrant County",
+      "site_score": 0.31226646330645047
+    },
+    {
+      "LOCATION_NAME": "7-Eleven",
+      "BRAND_NAME": "7-Eleven",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.3106221214915889
+    },
+    {
+      "LOCATION_NAME": "The Home Depot",
+      "BRAND_NAME": "The Home Depot",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.3080967243484659
+    },
+    {
+      "LOCATION_NAME": "Whataburger",
+      "BRAND_NAME": "Whataburger",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.30672142824952336
+    },
+    {
+      "LOCATION_NAME": "CVS",
+      "BRAND_NAME": "CVS",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.29919044538975614
+    },
+    {
+      "LOCATION_NAME": "Target",
+      "BRAND_NAME": "Target",
+      "CITY": "Hurst",
+      "county_name": "Tarrant County",
+      "site_score": 0.29709584525880106
+    },
+    {
+      "LOCATION_NAME": "CEFCO",
+      "BRAND_NAME": "CEFCO",
+      "CITY": "Forney",
+      "county_name": "Rockwall County",
+      "site_score": 0.27933423763173226
+    },
+    {
+      "LOCATION_NAME": "RaceTrac",
+      "BRAND_NAME": "RaceTrac",
+      "CITY": "North Richland Hills",
+      "county_name": "Tarrant County",
+      "site_score": 0.27758868009481097
+    },
+    {
+      "LOCATION_NAME": "Kroger",
+      "BRAND_NAME": "Kroger",
+      "CITY": "Duncanville",
+      "county_name": "Dallas County",
+      "site_score": 0.2709524582772146
+    },
+    {
+      "LOCATION_NAME": "RaceTrac",
+      "BRAND_NAME": "RaceTrac",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.26780896343523675
+    },
+    {
+      "LOCATION_NAME": "Sonic",
+      "BRAND_NAME": "Sonic",
+      "CITY": "Arlington",
+      "county_name": "Tarrant County",
+      "site_score": 0.2675273691523063
+    }
+  ]
+}

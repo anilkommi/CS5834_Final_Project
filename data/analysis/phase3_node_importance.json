@@ -1,0 +1,3682 @@
+{
+  "pagerank": {
+    "top_50": [
+      [
+        "Kroger",
+        0.003508280084449738
+      ],
+      [
+        "Kroger",
+        0.0030693201715555262
+      ],
+      [
+        "H-E-B",
+        0.0030613673399022133
+      ],
+      [
+        "Kroger",
+        0.0024309759965105517
+      ],
+      [
+        "Kroger",
+        0.002032686764279816
+      ],
+      [
+        "Walmart Supercenter",
+        0.0019954729684465993
+      ],
+      [
+        "H-E-B",
+        0.0019707297119875037
+      ],
+      [
+        "Target",
+        0.0018897814883631861
+      ],
+      [
+        "Kroger",
+        0.0018429314352239807
+      ],
+      [
+        "Walmart Supercenter",
+        0.0018305247992726258
+      ],
+      [
+        "H-E-B",
+        0.0017584457964180315
+      ],
+      [
+        "Walmart Supercenter",
+        0.0017404115245046189
+      ],
+      [
+        "Walmart Supercenter",
+        0.0016721966362433383
+      ],
+      [
+        "Walmart Neighborhood Market",
+        0.0016696218447160337
+      ],
+      [
+        "Kroger",
+        0.001668896087286958
+      ],
+      [
+        "Kroger",
+        0.0016349006950408954
+      ],
+      [
+        "Kroger",
+        0.0016028813338964084
+      ],
+      [
+        "Kroger",
+        0.001588892342636152
+      ],
+      [
+        "Walmart Supercenter",
+        0.0015327296901817891
+      ],
+      [
+        "Target",
+        0.0015317220431058354
+      ],
+      [
+        "H-E-B",
+        0.0015224473205184092
+      ],
+      [
+        "Target",
+        0.0015056327239812975
+      ],
+      [
+        "Walmart Supercenter",
+        0.001461718356495324
+      ],
+      [
+        "Kroger",
+        0.0014513381830330795
+      ],
+      [
+        "Walmart Supercenter",
+        0.0014221161993735762
+      ],
+      [
+        "Costco",
+        0.0014167744408565615
+      ],
+      [
+        "Target",
+        0.0013978834907524816
+      ],
+      [
+        "H-E-B",
+        0.0013475143330468203
+      ],
+      [
+        "Walmart Supercenter",
+        0.001342638166744221
+      ],
+      [
+        "Target",
+        0.0013331612484755741
+      ],
+      [
+        "Kroger",
+        0.001327328708219705
+      ],
+      [
+        "H-E-B",
+        0.0013271044869804323
+      ],
+      [
+        "QuikTrip",
+        0.0013125399985850405
+      ],
+      [
+        "Target",
+        0.0013009354153521602
+      ],
+      [
+        "Kroger",
+        0.0012960206841418538
+      ],
+      [
+        "Walmart Supercenter",
+        0.0012893148701715379
+      ],
+      [
+        "Target",
+        0.0012739740514576795
+      ],
+      [
+        "Walmart Supercenter",
+        0.0012728688985971452
+      ],
+      [
+        "Target",
+        0.001258320167330062
+      ],
+      [
+        "Walmart Neighborhood Market",
+        0.0012581807091642707
+      ],
+      [
+        "Walmart Supercenter",
+        0.001247609054412766
+      ],
+      [
+        "Target",
+        0.0012387742210143294
+      ],
+      [
+        "Target",
+        0.0012381744664701575
+      ],
+      [
+        "Target",
+        0.0012360059421223561
+      ],
+      [
+        "Walmart Supercenter",
+        0.0012275248441972187
+      ],
+      [
+        "Kroger",
+        0.001206913627586964
+      ],
+      [
+        "RaceTrac",
+        0.0012060426592291574
+      ],
+      [
+        "Kroger Fuel Center",
+        0.0011987698941350988
+      ],
+      [
+        "Walmart Supercenter",
+        0.0011954667568345354
+      ],
+      [
+        "Costco",
+        0.0011947649513400875
+      ]
+    ]
+  },
+  "hits": {
+    "top_authorities": [
+      [
+        "Kroger",
+        0.043582488935578326
+      ],
+      [
+        "Walmart Supercenter",
+        0.02954090011201012
+      ],
+      [
+        "Target",
+        0.019795168131288444
+      ],
+      [
+        "Chick-fil-A",
+        0.018853561047888722
+      ],
+      [
+        "QuikTrip",
+        0.013695626166361824
+      ],
+      [
+        "Shell Oil",
+        0.013578462932927348
+      ],
+      [
+        "7-Eleven",
+        0.01274150887107926
+      ],
+      [
+        "CVS",
+        0.00851623602982873
+      ],
+      [
+        "Whataburger",
+        0.008339995914736623
+      ],
+      [
+        "Walgreens",
+        0.007200644768733856
+      ],
+      [
+        "H-E-B",
+        0.006985543997901454
+      ],
+      [
+        "Target",
+        0.006897231661044831
+      ],
+      [
+        "The Home Depot",
+        0.006853977039143382
+      ],
+      [
+        "Costco",
+        0.006616712551574287
+      ],
+      [
+        "RaceTrac",
+        0.006387760607206207
+      ],
+      [
+        "Walmart Neighborhood Market",
+        0.006218262940382092
+      ],
+      [
+        "Walmart Supercenter",
+        0.005997292983668382
+      ],
+      [
+        "Walmart Neighborhood Market",
+        0.00592910843220659
+      ],
+      [
+        "Dollar Tree",
+        0.005747410078328034
+      ],
+      [
+        "Chick-fil-A",
+        0.005674874212311756
+      ],
+      [
+        "7-Eleven",
+        0.005557876816354517
+      ],
+      [
+        "Murphy USA",
+        0.005396858825385096
+      ],
+      [
+        "Sonic",
+        0.005366752667652631
+      ],
+      [
+        "QuikTrip",
+        0.0052366736850023455
+      ],
+      [
+        "Dollar General",
+        0.005030487764713434
+      ],
+      [
+        "Apple Retail Store",
+        0.0046498898540751074
+      ],
+      [
+        "Kroger",
+        0.00464659723974642
+      ],
+      [
+        "Starbucks",
+        0.004575297813766201
+      ],
+      [
+        "Whataburger",
+        0.004159840505888248
+      ],
+      [
+        "Kroger Fuel Center",
+        0.004116076552525079
+      ],
+      [
+        "RaceTrac",
+        0.004048145448456047
+      ],
+      [
+        "Shell Oil",
+        0.004041925033849839
+      ],
+      [
+        "ALDI",
+        0.004039228982887138
+      ],
+      [
+        "Murphy USA",
+        0.0040112744461504495
+      ],
+      [
+        "Murphy USA",
+        0.003977604845545694
+      ],
+      [
+        "RaceTrac",
+        0.0039268139883214485
+      ],
+      [
+        "Taco Bell",
+        0.0038877014685131483
+      ],
+      [
+        "QuikTrip",
+        0.003725087935352297
+      ],
+      [
+        "Target",
+        0.003680734966047183
+      ],
+      [
+        "Walmart Supercenter",
+        0.003598998317563221
+      ],
+      [
+        "Shell Oil",
+        0.0035165144501345183
+      ],
+      [
+        "QuikTrip",
+        0.0034716617351221372
+      ],
+      [
+        "Jack in the Box",
+        0.0034193114066266178
+      ],
+      [
+        "Shell Oil",
+        0.0032719574645578148
+      ],
+      [
+        "Whataburger",
+        0.003143095627589736
+      ],
+      [
+        "7-Eleven",
+        0.003092940892424431
+      ],
+      [
+        "Chevron",
+        0.0030853902480331924
+      ],
+      [
+        "Walmart Neighborhood Market",
+        0.002899183772607757
+      ],
+      [
+        "Academy Sports + Outdoors",
+        0.00288353428927469
+      ],
+      [
+        "Panda Express",
+        0.002839712266184574
+      ]
+    ],
+    "top_hubs": [
+      [
+        "Fast-Fix",
+        0.0020533485854954416
+      ],
+      [
+        "Phillips 66",
+        0.0017775790610678032
+      ],
+      [
+        "CubeSmart",
+        0.001760612636697804
+      ],
+      [
+        "WB Liquors & Wine",
+        0.0017212177634226395
+      ],
+      [
+        "Chicken Salad Chick",
+        0.0017015118725096348
+      ],
+      [
+        "Little Caesars",
+        0.0016983194725319335
+      ],
+      [
+        "Journeys Kidz",
+        0.0016973307486646736
+      ],
+      [
+        "Great American Cookies",
+        0.0016740979590685245
+      ],
+      [
+        "Old Navy",
+        0.0016690436996249002
+      ],
+      [
+        "Freebirds World Burrito",
+        0.0016529632587985856
+      ],
+      [
+        "Potato Corner",
+        0.0016412579431062803
+      ],
+      [
+        "Fitness Connection",
+        0.001636287621112548
+      ],
+      [
+        "Oakley",
+        0.0016286643547063224
+      ],
+      [
+        "Potbelly Sandwich Works",
+        0.0016232309306705992
+      ],
+      [
+        "Soma Intimates",
+        0.0016170422794803511
+      ],
+      [
+        "Kay Jewelers Parks At Arlington",
+        0.001615929984263001
+      ],
+      [
+        "Famous Footwear",
+        0.0016123052164235476
+      ],
+      [
+        "Uptown Cheapskate",
+        0.0016023772499690523
+      ],
+      [
+        "lululemon athletica",
+        0.00159435335243858
+      ],
+      [
+        "ULTA Beauty",
+        0.0015873337660945034
+      ],
+      [
+        "Ice at the Parks",
+        0.0015853813275861753
+      ],
+      [
+        "James Avery Craftsman",
+        0.0015824709155710973
+      ],
+      [
+        "Jack in the Box",
+        0.0015748913549646206
+      ],
+      [
+        "Cicis",
+        0.0015743105817979872
+      ],
+      [
+        "Academy Sports + Outdoors",
+        0.0015708558838771944
+      ],
+      [
+        "World Market",
+        0.0015633693519953203
+      ],
+      [
+        "Batteries Plus Bulbs",
+        0.0015613095264830406
+      ],
+      [
+        "Firestone Complete Auto Care",
+        0.001557705054244818
+      ],
+      [
+        "Firehouse Subs",
+        0.0015563990734071419
+      ],
+      [
+        "Foot Locker",
+        0.0015484667289788836
+      ],
+      [
+        "Jiffy Lube",
+        0.0015475919438634148
+      ],
+      [
+        "LIDS",
+        0.0015424299382887608
+      ],
+      [
+        "Pet Supplies Plus",
+        0.0015424020953616598
+      ],
+      [
+        "MedExpress Urgent Care",
+        0.0015400441881845432
+      ],
+      [
+        "Earthbound Trading Co.",
+        0.0015376144726084767
+      ],
+      [
+        "American Eagle Store Parks At Arlington",
+        0.0015359353111578102
+      ],
+      [
+        "Sarku Japan",
+        0.001533413082520506
+      ],
+      [
+        "Cotton On",
+        0.0015268341500773053
+      ],
+      [
+        "Starbucks",
+        0.0015256233008747787
+      ],
+      [
+        "JCPenney",
+        0.0015243051272833587
+      ],
+      [
+        "DSW (Designer Shoe Warehouse)",
+        0.001524157418970245
+      ],
+      [
+        "Kid to Kid",
+        0.001523853022179764
+      ],
+      [
+        "24 Hour Fitness",
+        0.0015197123936693299
+      ],
+      [
+        "Cotton On",
+        0.0015192370163986493
+      ],
+      [
+        "Windsor",
+        0.0015142821952556884
+      ],
+      [
+        "Starbucks",
+        0.0015121625045711646
+      ],
+      [
+        "Starbucks",
+        0.0015120331434054384
+      ],
+      [
+        "Smallcakes",
+        0.0015019313036687652
+      ],
+      [
+        "Whataburger",
+        0.0015008731783095644
+      ],
+      [
+        "Rally House",
+        0.0014989067931150612
+      ]
+    ]
+  },
+  "communities": {
+    "num_communities": 19,
+    "modularity": 0.8367176607887826,
+    "sizes": {
+      "5": 1460,
+      "6": 1146,
+      "3": 1136,
+      "13": 1078,
+      "7": 1032,
+      "1": 1029,
+      "10": 1020,
+      "0": 953,
+      "12": 928,
+      "4": 894,
+      "2": 697,
+      "16": 692,
+      "18": 546,
+      "9": 526,
+      "11": 483,
+      "15": 449,
+      "17": 442,
+      "8": 353,
+      "14": 343
+    }
+  },
+  "cliques": {
+    "total": 347123,
+    "max_size": 32,
+    "size_distribution": {
+      "7": 6500,
+      "6": 5438,
+      "10": 10628,
+      "12": 18399,
+      "11": 14518,
+      "9": 8530,
+      "8": 7327,
+      "5": 4667,
+      "2": 381,
+      "15": 28512,
+      "16": 26597,
+      "14": 26109,
+      "28": 1466,
+      "29": 1039,
+      "31": 144,
+      "30": 562,
+      "32": 23,
+      "26": 2381,
+      "27": 1661,
+      "19": 23604,
+      "21": 18885,
+      "18": 25323,
+      "20": 21104,
+      "22": 17214,
+      "13": 22540,
+      "3": 1595,
+      "4": 3159,
+      "17": 26201,
+      "23": 12392,
+      "24": 6947,
+      "25": 3277
+    }
+  },
+  "association_rules": {
+    "total_brand_pairs": 51650,
+    "total_rules": 10894,
+    "top_pairs": [
+      [
+        "Lovesac",
+        "The Home Depot",
+        93.33333333333333,
+        3
+      ],
+      [
+        "Regal Nails Salon & Spa",
+        "Walmart",
+        85.0,
+        8
+      ],
+      [
+        "Lovesac",
+        "Market Street",
+        83.33333333333333,
+        3
+      ],
+      [
+        "Factory Connection",
+        "Walmart",
+        80.66666666666667,
+        3
+      ],
+      [
+        "Camping World",
+        "Walmart",
+        80.25,
+        4
+      ],
+      [
+        "CrossFit",
+        "Whole Foods Market",
+        80.0,
+        3
+      ],
+      [
+        "Lovesac",
+        "CVS",
+        80.0,
+        3
+      ],
+      [
+        "Spring Market",
+        "Walmart",
+        77.375,
+        8
+      ],
+      [
+        "Brookshire Brothers",
+        "Walmart",
+        77.0,
+        10
+      ],
+      [
+        "SmartStyle Family Hair Salons",
+        "Walmart",
+        77.0,
+        11
+      ],
+      [
+        "L&W Supply",
+        "The Home Depot",
+        76.0,
+        3
+      ],
+      [
+        "SAS San Antonio Shoemakers",
+        "Walmart",
+        75.16666666666667,
+        6
+      ],
+      [
+        "Christian Brothers Automotive",
+        "Kroger",
+        75.0,
+        3
+      ],
+      [
+        "Movie Tavern by Marcus",
+        "Walmart",
+        74.66666666666667,
+        3
+      ],
+      [
+        "United Refrigeration",
+        "QuikTrip",
+        74.4,
+        5
+      ],
+      [
+        "Petsense",
+        "Walmart",
+        74.33333333333333,
+        3
+      ],
+      [
+        "FleetPride",
+        "Walmart",
+        73.25,
+        4
+      ],
+      [
+        "Caliber Auto Care",
+        "H-E-B",
+        73.0,
+        5
+      ],
+      [
+        "Murco Wall",
+        "The Home Depot",
+        72.66666666666667,
+        6
+      ],
+      [
+        "Lovesac",
+        "Kroger",
+        72.5,
+        4
+      ],
+      [
+        "Ferguson",
+        "The Home Depot",
+        71.9,
+        10
+      ],
+      [
+        "E-Z Mart",
+        "Walmart",
+        71.6,
+        15
+      ],
+      [
+        "Workout Anytime",
+        "Walmart",
+        71.44444444444444,
+        9
+      ],
+      [
+        "Corner Bakery Cafe",
+        "Dollar General",
+        71.33333333333333,
+        3
+      ],
+      [
+        "Valvoline Express Care",
+        "Walmart",
+        71.25,
+        8
+      ],
+      [
+        "Lovesac",
+        "Chick-fil-A",
+        71.25,
+        4
+      ],
+      [
+        "Daylight Donuts",
+        "Walmart",
+        71.0,
+        3
+      ],
+      [
+        "Save-A-Lot",
+        "Walmart",
+        71.0,
+        3
+      ],
+      [
+        "CrossFit",
+        "Walmart",
+        70.875,
+        8
+      ],
+      [
+        "WSS",
+        "Walmart",
+        70.8,
+        10
+      ],
+      [
+        "StretchLab",
+        "Chick-fil-A",
+        70.75,
+        4
+      ],
+      [
+        "Crumbl Cookies",
+        "Chick-fil-A",
+        70.66666666666667,
+        3
+      ],
+      [
+        "Exxon Mobil",
+        "Famous Footwear",
+        70.0,
+        3
+      ],
+      [
+        "Texas Family Fitness",
+        "RaceTrac",
+        70.0,
+        6
+      ],
+      [
+        "Kwik Chek now TXB",
+        "Walmart",
+        70.0,
+        6
+      ],
+      [
+        "Metro by T-Mobile",
+        "Walmart",
+        69.8,
+        15
+      ],
+      [
+        "Penske Truck Rental",
+        "7-Eleven",
+        69.5,
+        14
+      ],
+      [
+        "Cricket Wireless",
+        "Walmart",
+        69.42857142857143,
+        28
+      ],
+      [
+        "Little Caesars",
+        "Walmart",
+        69.09278350515464,
+        97
+      ],
+      [
+        "Redbox",
+        "Walmart",
+        68.75,
+        4
+      ],
+      [
+        "Huddle House",
+        "Walmart",
+        68.66666666666667,
+        3
+      ],
+      [
+        "Caliber Auto Care",
+        "Chick-fil-A",
+        68.57142857142857,
+        7
+      ],
+      [
+        "MainStay Suites",
+        "Walmart",
+        68.33333333333333,
+        3
+      ],
+      [
+        "Atwoods Ranch & Home",
+        "Walmart",
+        68.16666666666667,
+        6
+      ],
+      [
+        "Ashley Stewart",
+        "Walmart",
+        68.0,
+        4
+      ],
+      [
+        "U-Haul",
+        "Walmart",
+        67.96666666666667,
+        30
+      ],
+      [
+        "Caliber Auto Care",
+        "Kroger",
+        67.85714285714286,
+        7
+      ],
+      [
+        "Shell Oil",
+        "Hollister",
+        67.66666666666667,
+        3
+      ],
+      [
+        "Caliber Auto Care",
+        "Walmart",
+        67.5,
+        8
+      ],
+      [
+        "Kroger Fuel Center",
+        "Kroger",
+        67.42105263157895,
+        19
+      ],
+      [
+        "Pilot Flying J",
+        "Walmart",
+        67.33333333333333,
+        9
+      ],
+      [
+        "Dollar Tree",
+        "Walmart",
+        67.25,
+        148
+      ],
+      [
+        "Bowlero",
+        "Walmart",
+        67.25,
+        4
+      ],
+      [
+        "El Rancho Supermercado",
+        "Walmart",
+        67.2,
+        20
+      ],
+      [
+        "Exxon Mobil",
+        "Walmart",
+        67.14285714285714,
+        98
+      ],
+      [
+        "Ace Hardware",
+        "Walmart",
+        67.04,
+        25
+      ],
+      [
+        "CrossFit",
+        "Starbucks",
+        66.85714285714286,
+        7
+      ],
+      [
+        "Cato Fashions",
+        "Walmart",
+        66.76666666666667,
+        30
+      ],
+      [
+        "Dollar General",
+        "Walmart",
+        66.69322709163346,
+        251
+      ],
+      [
+        "ALDI",
+        "AT&T",
+        66.66666666666667,
+        3
+      ],
+      [
+        "Ferguson",
+        "Walmart",
+        66.66666666666667,
+        9
+      ],
+      [
+        "Tempur",
+        "Kroger",
+        66.66666666666667,
+        3
+      ],
+      [
+        "Eagle Transmission",
+        "Nike",
+        66.66666666666667,
+        3
+      ],
+      [
+        "StretchLab",
+        "Costco",
+        66.66666666666667,
+        3
+      ],
+      [
+        "Tractor Supply Co.",
+        "Walmart",
+        66.37037037037037,
+        27
+      ],
+      [
+        "Zumiez",
+        "Walmart",
+        66.125,
+        8
+      ],
+      [
+        "Chicken Express",
+        "Walmart",
+        66.10526315789474,
+        57
+      ],
+      [
+        "CrossFit",
+        "Target",
+        66.0,
+        6
+      ],
+      [
+        "Texas de Brazil",
+        "Walmart",
+        66.0,
+        3
+      ],
+      [
+        "Comet Cleaners",
+        "Walmart",
+        65.7,
+        10
+      ],
+      [
+        "Hopdoddy Burger Bar",
+        "Target",
+        65.66666666666667,
+        3
+      ],
+      [
+        "HomeSense",
+        "Walmart",
+        65.66666666666667,
+        3
+      ],
+      [
+        "ALDI",
+        "Walmart",
+        65.65853658536585,
+        41
+      ],
+      [
+        "Murphy USA",
+        "Walmart",
+        65.4065934065934,
+        91
+      ],
+      [
+        "Lovesac",
+        "7-Eleven",
+        65.4,
+        5
+      ],
+      [
+        "Pet Supermarket",
+        "Kroger",
+        65.33333333333333,
+        6
+      ],
+      [
+        "Movie Tavern by Marcus",
+        "QuikTrip",
+        65.33333333333333,
+        3
+      ],
+      [
+        "Boost Mobile",
+        "Walmart",
+        65.25,
+        8
+      ],
+      [
+        "Williams Chicken",
+        "Walmart",
+        65.17647058823529,
+        17
+      ],
+      [
+        "Citi Trends",
+        "Walmart",
+        65.11111111111111,
+        18
+      ],
+      [
+        "SNIPES",
+        "Walmart",
+        65.0,
+        4
+      ],
+      [
+        "Johnson Fitness & Wellness",
+        "Target",
+        65.0,
+        3
+      ],
+      [
+        "Mobil",
+        "Walmart",
+        64.83333333333333,
+        18
+      ],
+      [
+        "Penske Truck Rental",
+        "Walmart",
+        64.64285714285714,
+        14
+      ],
+      [
+        "uBreakiFix",
+        "Walmart",
+        64.6,
+        5
+      ],
+      [
+        "Caliber Auto Care",
+        "7-Eleven",
+        64.5,
+        10
+      ],
+      [
+        "White Cap",
+        "QuikTrip",
+        64.4,
+        10
+      ],
+      [
+        "United Refrigeration",
+        "7-Eleven",
+        64.4,
+        5
+      ],
+      [
+        "CrossFit",
+        "Sprouts Farmers Market",
+        64.33333333333333,
+        3
+      ],
+      [
+        "H&R Block",
+        "Target",
+        64.33333333333333,
+        3
+      ],
+      [
+        NaN,
+        "Walmart",
+        64.33333333333333,
+        3
+      ],
+      [
+        "Kendra Scott",
+        "Walmart",
+        64.33333333333333,
+        6
+      ],
+      [
+        "Phillips 66",
+        "Walmart",
+        64.27272727272727,
+        11
+      ],
+      [
+        "Ferguson",
+        "7-Eleven",
+        64.27272727272727,
+        11
+      ],
+      [
+        "Lovesac",
+        "Circle K",
+        64.25,
+        4
+      ],
+      [
+        "Dairy Queen",
+        "Walmart",
+        64.24657534246575,
+        73
+      ],
+      [
+        "United Refrigeration",
+        "The Home Depot",
+        64.2,
+        5
+      ],
+      [
+        "AT&T",
+        "Walmart",
+        64.19444444444444,
+        72
+      ],
+      [
+        "Rainbow Shops",
+        "Walmart",
+        64.0625,
+        16
+      ],
+      [
+        "Exxon Mobil",
+        "Old Navy",
+        64.0,
+        4
+      ]
+    ],
+    "rules": [
+      {
+        "antecedent": "Regal Nails Salon & Spa",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.85,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 44.885453988147944,
+        "avg_crossshop_pct": 85.0,
+        "edge_count": 8,
+        "lift": 4.0
+      },
+      {
+        "antecedent": "Spring Market",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.77375,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 40.85896473332879,
+        "avg_crossshop_pct": 77.375,
+        "edge_count": 8,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "SmartStyle Family Hair Salons",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.77,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 40.66094067161637,
+        "avg_crossshop_pct": 77.0,
+        "edge_count": 11,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "Brookshire Brothers",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.77,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 40.66094067161637,
+        "avg_crossshop_pct": 77.0,
+        "edge_count": 10,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "SAS San Antonio Shoemakers",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.7516666666666667,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 39.69282303657789,
+        "avg_crossshop_pct": 75.16666666666667,
+        "edge_count": 6,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "United Refrigeration",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.7440000000000001,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 40.493312552653755,
+        "avg_crossshop_pct": 74.4,
+        "edge_count": 5,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "H-E-B",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.73,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 67.86583882959587,
+        "avg_crossshop_pct": 73.0,
+        "edge_count": 5,
+        "lift": 4.5
+      },
+      {
+        "antecedent": "Ferguson",
+        "consequent": "The Home Depot",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Building Material and Supplies Dealers",
+        "confidence": 0.7190000000000001,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 43.81085192171658,
+        "avg_crossshop_pct": 71.9,
+        "edge_count": 10,
+        "lift": 3.9
+      },
+      {
+        "antecedent": "E-Z Mart",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.716,
+        "support": 1.9348572268852282e-05,
+        "lift_raw": 37.80939418295756,
+        "avg_crossshop_pct": 71.6,
+        "edge_count": 15,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Workout Anytime",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.7144444444444444,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 37.72725086846945,
+        "avg_crossshop_pct": 71.44444444444444,
+        "edge_count": 9,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Valvoline Express Care",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.7125,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 37.6245717253593,
+        "avg_crossshop_pct": 71.25,
+        "edge_count": 8,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "CrossFit",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.70875,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 37.426547663646886,
+        "avg_crossshop_pct": 70.875,
+        "edge_count": 8,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "WSS",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.708,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 37.386942851304404,
+        "avg_crossshop_pct": 70.8,
+        "edge_count": 10,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Texas Family Fitness",
+        "consequent": "RaceTrac",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.7,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 40.861057149311044,
+        "avg_crossshop_pct": 70.0,
+        "edge_count": 6,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "Kwik Chek now TXB",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.7,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 36.96449151965125,
+        "avg_crossshop_pct": 70.0,
+        "edge_count": 6,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Metro by T-Mobile",
+        "consequent": "Walmart",
+        "antecedent_category": "Wired and Wireless Telecommunications Carriers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.698,
+        "support": 1.9348572268852282e-05,
+        "lift_raw": 36.85887868673795,
+        "avg_crossshop_pct": 69.8,
+        "edge_count": 15,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Penske Truck Rental",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.695,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 37.86362930428672,
+        "avg_crossshop_pct": 69.5,
+        "edge_count": 14,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Cricket Wireless",
+        "consequent": "Walmart",
+        "antecedent_category": "Wired and Wireless Telecommunications Carriers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6942857142857143,
+        "support": 3.611733490185759e-05,
+        "lift_raw": 36.66274056847042,
+        "avg_crossshop_pct": 69.42857142857143,
+        "edge_count": 28,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Little Caesars",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6909278350515464,
+        "support": 0.0001251207673385781,
+        "lift_raw": 36.485422999219836,
+        "avg_crossshop_pct": 69.09278350515464,
+        "edge_count": 97,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "Chick-fil-A",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Restaurants and Other Eating Places",
+        "confidence": 0.6857142857142857,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 36.27683128936029,
+        "avg_crossshop_pct": 68.57142857142857,
+        "edge_count": 7,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Atwoods Ranch & Home",
+        "consequent": "Walmart",
+        "antecedent_category": "Lawn and Garden Equipment and Supplies Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6816666666666668,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 35.996373884612765,
+        "avg_crossshop_pct": 68.16666666666667,
+        "edge_count": 6,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "U-Haul",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6796666666666666,
+        "support": 3.8697144537704565e-05,
+        "lift_raw": 35.89076105169947,
+        "avg_crossshop_pct": 67.96666666666667,
+        "edge_count": 30,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "Kroger",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.6785714285714286,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 37.57594132653062,
+        "avg_crossshop_pct": 67.85714285714286,
+        "edge_count": 7,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.675,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 35.644331108235136,
+        "avg_crossshop_pct": 67.5,
+        "edge_count": 8,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Kroger Fuel Center",
+        "consequent": "Kroger",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.6742105263157895,
+        "support": 2.4508191540546224e-05,
+        "lift_raw": 37.33445605263158,
+        "avg_crossshop_pct": 67.42105263157895,
+        "edge_count": 19,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Pilot Flying J",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6733333333333333,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 35.55632041414072,
+        "avg_crossshop_pct": 67.33333333333333,
+        "edge_count": 9,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "El Rancho Supermercado",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.672,
+        "support": 2.579809635846971e-05,
+        "lift_raw": 35.4859118588652,
+        "avg_crossshop_pct": 67.2,
+        "edge_count": 20,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Exxon Mobil",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6714285714285714,
+        "support": 0.00012641067215650158,
+        "lift_raw": 35.45573676374711,
+        "avg_crossshop_pct": 67.14285714285714,
+        "edge_count": 98,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Ace Hardware",
+        "consequent": "Walmart",
+        "antecedent_category": "Building Material and Supplies Dealers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6704000000000001,
+        "support": 3.224762044808714e-05,
+        "lift_raw": 35.40142159253457,
+        "avg_crossshop_pct": 67.04,
+        "edge_count": 25,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "CrossFit",
+        "consequent": "Starbucks",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "Restaurants and Other Eating Places",
+        "confidence": 0.6685714285714286,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 38.66547322427666,
+        "avg_crossshop_pct": 66.85714285714286,
+        "edge_count": 7,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Cato Fashions",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6676666666666666,
+        "support": 3.8697144537704565e-05,
+        "lift_raw": 35.25708405421973,
+        "avg_crossshop_pct": 66.76666666666667,
+        "edge_count": 30,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Ferguson",
+        "consequent": "Walmart",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6666666666666667,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 35.2042776377631,
+        "avg_crossshop_pct": 66.66666666666667,
+        "edge_count": 9,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Tractor Supply Co.",
+        "consequent": "Walmart",
+        "antecedent_category": "Building Material and Supplies Dealers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6637037037037037,
+        "support": 3.482743008393411e-05,
+        "lift_raw": 35.04781418159526,
+        "avg_crossshop_pct": 66.37037037037037,
+        "edge_count": 27,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Zumiez",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.66125,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 34.91824288195627,
+        "avg_crossshop_pct": 66.125,
+        "edge_count": 8,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Chicken Express",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6610526315789474,
+        "support": 7.352457462163867e-05,
+        "lift_raw": 34.90782056291877,
+        "avg_crossshop_pct": 66.10526315789474,
+        "edge_count": 57,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "CrossFit",
+        "consequent": "Target",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.66,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 37.244552336584654,
+        "avg_crossshop_pct": 66.0,
+        "edge_count": 6,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Comet Cleaners",
+        "consequent": "Walmart",
+        "antecedent_category": "Drycleaning and Laundry Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.657,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 34.69381561201553,
+        "avg_crossshop_pct": 65.7,
+        "edge_count": 10,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "ALDI",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6565853658536586,
+        "support": 5.2886097534862905e-05,
+        "lift_raw": 34.67192026860668,
+        "avg_crossshop_pct": 65.65853658536585,
+        "edge_count": 41,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Murphy USA",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.654065934065934,
+        "support": 0.00011738133843103718,
+        "lift_raw": 34.53887810438999,
+        "avg_crossshop_pct": 65.4065934065934,
+        "edge_count": 91,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Lovesac",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Furniture Stores",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.654,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 35.62994757554463,
+        "avg_crossshop_pct": 65.4,
+        "edge_count": 5,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Pet Supermarket",
+        "consequent": "Kroger",
+        "antecedent_category": "Other Miscellaneous Store Retailers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.6533333333333333,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 36.178380000000004,
+        "avg_crossshop_pct": 65.33333333333333,
+        "edge_count": 6,
+        "lift": 3.7
+      },
+      {
+        "antecedent": "Boost Mobile",
+        "consequent": "Walmart",
+        "antecedent_category": "Wired and Wireless Telecommunications Carriers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6525,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 34.45618673796062,
+        "avg_crossshop_pct": 65.25,
+        "edge_count": 8,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Williams Chicken",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6517647058823529,
+        "support": 2.192838190469925e-05,
+        "lift_raw": 34.41735849056603,
+        "avg_crossshop_pct": 65.17647058823529,
+        "edge_count": 17,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Citi Trends",
+        "consequent": "Walmart",
+        "antecedent_category": "Department Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6511111111111112,
+        "support": 2.3218286722622736e-05,
+        "lift_raw": 34.38284449288196,
+        "avg_crossshop_pct": 65.11111111111111,
+        "edge_count": 18,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Mobil",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6483333333333333,
+        "support": 2.3218286722622736e-05,
+        "lift_raw": 34.2361600027246,
+        "avg_crossshop_pct": 64.83333333333333,
+        "edge_count": 18,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Penske Truck Rental",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6464285714285714,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 34.13557635233099,
+        "avg_crossshop_pct": 64.64285714285714,
+        "edge_count": 14,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "uBreakiFix",
+        "consequent": "Walmart",
+        "antecedent_category": "Electronics and Appliance Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6459999999999999,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 34.11294503099243,
+        "avg_crossshop_pct": 64.6,
+        "edge_count": 5,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.645,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 35.13962719606466,
+        "avg_crossshop_pct": 64.5,
+        "edge_count": 10,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "White Cap",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Machinery, Equipment, and Supplies Merchant Wholesalers",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.644,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 35.050663016006744,
+        "avg_crossshop_pct": 64.4,
+        "edge_count": 10,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "United Refrigeration",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.644,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 35.085147153900216,
+        "avg_crossshop_pct": 64.4,
+        "edge_count": 5,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Kendra Scott",
+        "consequent": "Walmart",
+        "antecedent_category": "Jewelry, Luggage, and Leather Goods Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6433333333333333,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 33.97212792044138,
+        "avg_crossshop_pct": 64.33333333333333,
+        "edge_count": 6,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Phillips 66",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6427272727272727,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 33.94012403167978,
+        "avg_crossshop_pct": 64.27272727272727,
+        "edge_count": 11,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Ferguson",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.6427272727272727,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 35.015808918418195,
+        "avg_crossshop_pct": 64.27272727272727,
+        "edge_count": 11,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Dairy Queen",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6424657534246575,
+        "support": 9.416305170841443e-05,
+        "lift_raw": 33.92631413447443,
+        "avg_crossshop_pct": 64.24657534246575,
+        "edge_count": 73,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "United Refrigeration",
+        "consequent": "The Home Depot",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Building Material and Supplies Dealers",
+        "confidence": 0.642,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 39.11900825277058,
+        "avg_crossshop_pct": 64.2,
+        "edge_count": 5,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "AT&T",
+        "consequent": "Walmart",
+        "antecedent_category": "Wired and Wireless Telecommunications Carriers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6419444444444444,
+        "support": 9.287314689049094e-05,
+        "lift_raw": 33.89878567536271,
+        "avg_crossshop_pct": 64.19444444444444,
+        "edge_count": 72,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Rainbow Shops",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.640625,
+        "support": 2.0638477086775767e-05,
+        "lift_raw": 33.82911054253797,
+        "avg_crossshop_pct": 64.0625,
+        "edge_count": 16,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Walmart Fuel Station",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.64,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 33.796106532252566,
+        "avg_crossshop_pct": 64.0,
+        "edge_count": 12,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "White Cap",
+        "consequent": "The Home Depot",
+        "antecedent_category": "Machinery, Equipment, and Supplies Merchant Wholesalers",
+        "consequent_category": "Building Material and Supplies Dealers",
+        "confidence": 0.64,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 38.9971421834473,
+        "avg_crossshop_pct": 64.0,
+        "edge_count": 10,
+        "lift": 3.8
+      },
+      {
+        "antecedent": "Dutch Bros Coffee",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6371428571428571,
+        "support": 5.4176002352786386e-05,
+        "lift_raw": 33.645231056662155,
+        "avg_crossshop_pct": 63.714285714285715,
+        "edge_count": 42,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Pizza Patr\u00f3n",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6369230769230769,
+        "support": 1.676876263300531e-05,
+        "lift_raw": 33.63362525084751,
+        "avg_crossshop_pct": 63.69230769230769,
+        "edge_count": 13,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Trek Bicycle",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Transportation Equipment Manufacturing",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.636,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 33.58488086642599,
+        "avg_crossshop_pct": 63.6,
+        "edge_count": 5,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "La Michoacana Meat Market",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.635,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 33.53207444996934,
+        "avg_crossshop_pct": 63.5,
+        "edge_count": 10,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Shell Oil",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6337606837606837,
+        "support": 0.0001509188636970478,
+        "lift_raw": 33.46663060051453,
+        "avg_crossshop_pct": 63.376068376068375,
+        "edge_count": 117,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Enterprise Rent-A-Car",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6322727272727273,
+        "support": 2.8377905994316678e-05,
+        "lift_raw": 33.388056950542136,
+        "avg_crossshop_pct": 63.22727272727273,
+        "edge_count": 22,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "AutoZone",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.631731843575419,
+        "support": 0.0002308929624083039,
+        "lift_raw": 33.35949482076746,
+        "avg_crossshop_pct": 63.1731843575419,
+        "edge_count": 179,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Burger King",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6317272727272727,
+        "support": 0.0001418895299715834,
+        "lift_raw": 33.35925345065669,
+        "avg_crossshop_pct": 63.17272727272727,
+        "edge_count": 110,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Taco Casa",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6309615384615385,
+        "support": 6.707505053202124e-05,
+        "lift_raw": 33.3188177681252,
+        "avg_crossshop_pct": 63.09615384615385,
+        "edge_count": 52,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "World Market",
+        "consequent": "Walmart",
+        "antecedent_category": "Home Furnishings Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.63,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 33.26804236768612,
+        "avg_crossshop_pct": 63.0,
+        "edge_count": 7,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Great Clips",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.628955223880597,
+        "support": 0.00017284724560174704,
+        "lift_raw": 33.21287148482097,
+        "avg_crossshop_pct": 62.8955223880597,
+        "edge_count": 134,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "ideal dental",
+        "consequent": "Walmart",
+        "antecedent_category": "Offices of Dentists",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6281818181818182,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 33.17203070140131,
+        "avg_crossshop_pct": 62.81818181818182,
+        "edge_count": 11,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Pizza Hut",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6279084967320262,
+        "support": 0.00019735543714229328,
+        "lift_raw": 33.157597575097064,
+        "avg_crossshop_pct": 62.790849673202615,
+        "edge_count": 153,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Jack in the Box",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6260674157303371,
+        "support": 0.0002296030575903804,
+        "lift_raw": 33.06037668499145,
+        "avg_crossshop_pct": 62.60674157303371,
+        "edge_count": 178,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "CrossFit",
+        "consequent": "Chick-fil-A",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "Restaurants and Other Eating Places",
+        "confidence": 0.626,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 33.11772389791183,
+        "avg_crossshop_pct": 62.6,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Brakes Plus",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.625,
+        "support": 5.6755811988633356e-05,
+        "lift_raw": 33.0040102854029,
+        "avg_crossshop_pct": 62.5,
+        "edge_count": 44,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Vans",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.625,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 33.0040102854029,
+        "avg_crossshop_pct": 62.5,
+        "edge_count": 12,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "FASTSIGNS",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Miscellaneous Manufacturing",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.625,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 33.0040102854029,
+        "avg_crossshop_pct": 62.5,
+        "edge_count": 8,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Penske Truck Rental",
+        "consequent": "Shell Oil",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.625,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 35.05765682656826,
+        "avg_crossshop_pct": 62.5,
+        "edge_count": 6,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Cicis",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.623728813559322,
+        "support": 7.610438425748564e-05,
+        "lift_raw": 32.93688348482242,
+        "avg_crossshop_pct": 62.3728813559322,
+        "edge_count": 59,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Caliber Collision",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6227027027027028,
+        "support": 4.772647826316896e-05,
+        "lift_raw": 32.8826982475971,
+        "avg_crossshop_pct": 62.270270270270274,
+        "edge_count": 37,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Minuteman Press",
+        "consequent": "Walmart",
+        "antecedent_category": "Printing and Related Support Activities",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.622,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 32.845591036032964,
+        "avg_crossshop_pct": 62.2,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "NAPA Auto Parts",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.618,
+        "support": 3.224762044808714e-05,
+        "lift_raw": 32.63436537020639,
+        "avg_crossshop_pct": 61.8,
+        "edge_count": 25,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Motel 6",
+        "consequent": "Walmart",
+        "antecedent_category": "Traveler Accommodation",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6175,
+        "support": 3.611733490185759e-05,
+        "lift_raw": 32.607962161978065,
+        "avg_crossshop_pct": 61.75,
+        "edge_count": 28,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Goodwill Industries",
+        "consequent": "Walmart",
+        "antecedent_category": "Used Merchandise Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6166666666666667,
+        "support": 4.256685899147502e-05,
+        "lift_raw": 32.56395681493086,
+        "avg_crossshop_pct": 61.666666666666664,
+        "edge_count": 33,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Smallcakes",
+        "consequent": "Kroger",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.6166666666666667,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 34.147960714285716,
+        "avg_crossshop_pct": 61.666666666666664,
+        "edge_count": 9,
+        "lift": 3.6
+      },
+      {
+        "antecedent": "Caliber Auto Care",
+        "consequent": "Circle K",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.616,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 46.76406345475911,
+        "avg_crossshop_pct": 61.6,
+        "edge_count": 5,
+        "lift": 4.0
+      },
+      {
+        "antecedent": "Sonic",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6158964143426295,
+        "support": 0.00032376610929879486,
+        "lift_raw": 32.52328254993106,
+        "avg_crossshop_pct": 61.58964143426295,
+        "edge_count": 251,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Subway",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6158258258258258,
+        "support": 0.00042953830436852066,
+        "lift_raw": 32.51955502331566,
+        "avg_crossshop_pct": 61.58258258258258,
+        "edge_count": 333,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "United States Postal Service (USPS)",
+        "consequent": "Walmart",
+        "antecedent_category": "Postal Service",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6154022988505747,
+        "support": 0.00022444343831868647,
+        "lift_raw": 32.49719008147993,
+        "avg_crossshop_pct": 61.54022988505747,
+        "edge_count": 174,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Baskin Robbins",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.615,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 32.475946120836454,
+        "avg_crossshop_pct": 61.5,
+        "edge_count": 8,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Home Zone Furniture",
+        "consequent": "Walmart",
+        "antecedent_category": "Furniture Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.615,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 32.475946120836454,
+        "avg_crossshop_pct": 61.5,
+        "edge_count": 6,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Pollo Campero",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.614,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 32.42313970437981,
+        "avg_crossshop_pct": 61.4,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Spectrum",
+        "consequent": "Walmart",
+        "antecedent_category": "Cable and Other Subscription Programming",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6122727272727273,
+        "support": 2.8377905994316678e-05,
+        "lift_raw": 32.33192862140924,
+        "avg_crossshop_pct": 61.22727272727273,
+        "edge_count": 22,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Ferguson",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.6122222222222222,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 33.3211099410278,
+        "avg_crossshop_pct": 61.22222222222222,
+        "edge_count": 9,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Family Thrift Center",
+        "consequent": "Walmart",
+        "antecedent_category": "Used Merchandise Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.612,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 32.31752687146652,
+        "avg_crossshop_pct": 61.2,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Rack Room Shoes",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.61,
+        "support": 1.9348572268852282e-05,
+        "lift_raw": 32.21191403855323,
+        "avg_crossshop_pct": 61.0,
+        "edge_count": 15,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Jiffy Lube",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.609090909090909,
+        "support": 4.256685899147502e-05,
+        "lift_raw": 32.16390820541082,
+        "avg_crossshop_pct": 60.90909090909091,
+        "edge_count": 33,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Firestone Complete Auto Care",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.60875,
+        "support": 5.159619271693942e-05,
+        "lift_raw": 32.145906017982426,
+        "avg_crossshop_pct": 60.875,
+        "edge_count": 40,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "E-Z Mart",
+        "consequent": "H-E-B",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.60875,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 56.593601900707526,
+        "avg_crossshop_pct": 60.875,
+        "edge_count": 8,
+        "lift": 4.3
+      },
+      {
+        "antecedent": "MedExpress Urgent Care",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Outpatient Care Centers",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.606,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 32.982456192080875,
+        "avg_crossshop_pct": 60.6,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Wingstop",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6052830188679246,
+        "support": 0.00013672991069988945,
+        "lift_raw": 31.962827168474718,
+        "avg_crossshop_pct": 60.528301886792455,
+        "edge_count": 106,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Hibbett Sports",
+        "consequent": "Walmart",
+        "antecedent_category": "Sporting Goods, Hobby, and Musical Instrument Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6045833333333334,
+        "support": 3.095771563016365e-05,
+        "lift_raw": 31.925879282746404,
+        "avg_crossshop_pct": 60.458333333333336,
+        "edge_count": 24,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Fast-Fix",
+        "consequent": "Walmart",
+        "antecedent_category": "Electronic and Precision Equipment Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6042857142857143,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 31.910163087372403,
+        "avg_crossshop_pct": 60.42857142857143,
+        "edge_count": 7,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Concentra",
+        "consequent": "Walmart",
+        "antecedent_category": "Outpatient Care Centers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6035714285714285,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 31.872444218474797,
+        "avg_crossshop_pct": 60.357142857142854,
+        "edge_count": 14,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "KFC",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6034285714285714,
+        "support": 9.029333725464398e-05,
+        "lift_raw": 31.86490044469528,
+        "avg_crossshop_pct": 60.34285714285714,
+        "edge_count": 70,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Popeyes Louisiana Kitchen",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6033,
+        "support": 0.00012899048179234855,
+        "lift_raw": 31.858111048293708,
+        "avg_crossshop_pct": 60.33,
+        "edge_count": 100,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "CEFCO",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.602,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 31.78946270690007,
+        "avg_crossshop_pct": 60.2,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Burlington",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6014285714285714,
+        "support": 3.611733490185759e-05,
+        "lift_raw": 31.75928761178199,
+        "avg_crossshop_pct": 60.142857142857146,
+        "edge_count": 28,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Red Robin Gourmet Burgers",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6014285714285714,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 31.75928761178199,
+        "avg_crossshop_pct": 60.142857142857146,
+        "edge_count": 7,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Monarch Dental",
+        "consequent": "Walmart",
+        "antecedent_category": "Offices of Dentists",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.6011538461538461,
+        "support": 3.353752526601062e-05,
+        "lift_raw": 31.74478035451368,
+        "avg_crossshop_pct": 60.11538461538461,
+        "edge_count": 26,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Penske Truck Rental",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Automotive Equipment Rental and Leasing",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.6008333333333333,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 32.70125263268745,
+        "avg_crossshop_pct": 60.083333333333336,
+        "edge_count": 12,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Hobby Lobby Stores",
+        "consequent": "Walmart",
+        "antecedent_category": "Sporting Goods, Hobby, and Musical Instrument Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5983333333333334,
+        "support": 3.8697144537704565e-05,
+        "lift_raw": 31.595839179892376,
+        "avg_crossshop_pct": 59.833333333333336,
+        "edge_count": 30,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Valero Energy",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5978048780487805,
+        "support": 0.0001586582926045887,
+        "lift_raw": 31.56793335005756,
+        "avg_crossshop_pct": 59.78048780487805,
+        "edge_count": 123,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Panda Express",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5975510204081632,
+        "support": 0.00012641067215650158,
+        "lift_raw": 31.554528037766428,
+        "avg_crossshop_pct": 59.755102040816325,
+        "edge_count": 98,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Health Mart",
+        "consequent": "Walmart",
+        "antecedent_category": "Health and Personal Care Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5975,
+        "support": 2.0638477086775767e-05,
+        "lift_raw": 31.551833832845173,
+        "avg_crossshop_pct": 59.75,
+        "edge_count": 16,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "SCP Distributors",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Miscellaneous Durable Goods Merchant Wholesalers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.5975,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 32.55182519325369,
+        "avg_crossshop_pct": 59.75,
+        "edge_count": 8,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Kroger Fuel Center",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5973684210526315,
+        "support": 2.4508191540546224e-05,
+        "lift_raw": 31.544885620153504,
+        "avg_crossshop_pct": 59.73684210526316,
+        "edge_count": 19,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Golden Chick",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5972500000000001,
+        "support": 0.00010319238543387883,
+        "lift_raw": 31.538632228731014,
+        "avg_crossshop_pct": 59.725,
+        "edge_count": 80,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Sally Beauty Supply",
+        "consequent": "Walmart",
+        "antecedent_category": "Health and Personal Care Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5965671641791045,
+        "support": 8.642362280087352e-05,
+        "lift_raw": 31.502574116001288,
+        "avg_crossshop_pct": 59.656716417910445,
+        "edge_count": 67,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "DTLR",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.59625,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 31.485825812274363,
+        "avg_crossshop_pct": 59.625,
+        "edge_count": 8,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "FedEx",
+        "consequent": "Walmart",
+        "antecedent_category": "Couriers and Express Delivery Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5955263157894737,
+        "support": 4.901638308109245e-05,
+        "lift_raw": 31.447610642470213,
+        "avg_crossshop_pct": 59.55263157894737,
+        "edge_count": 38,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "SOI Brow Threading",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5933333333333334,
+        "support": 1.9348572268852282e-05,
+        "lift_raw": 31.331807097609154,
+        "avg_crossshop_pct": 59.333333333333336,
+        "edge_count": 15,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Simple Simon\u2019s Pizza",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5933333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 31.331807097609154,
+        "avg_crossshop_pct": 59.333333333333336,
+        "edge_count": 6,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Sport Clips",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5932,
+        "support": 6.449524089617428e-05,
+        "lift_raw": 31.324766242081598,
+        "avg_crossshop_pct": 59.32,
+        "edge_count": 50,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Scooter\u2019s Coffee and Yogurt",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5925,
+        "support": 3.095771563016365e-05,
+        "lift_raw": 31.28780175056195,
+        "avg_crossshop_pct": 59.25,
+        "edge_count": 24,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Pure Barre",
+        "consequent": "Chick-fil-A",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "Restaurants and Other Eating Places",
+        "confidence": 0.5920000000000001,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 31.318997679814387,
+        "avg_crossshop_pct": 59.2,
+        "edge_count": 10,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Fatburger",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5916666666666667,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 31.243796403514743,
+        "avg_crossshop_pct": 59.166666666666664,
+        "edge_count": 6,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Western Union",
+        "consequent": "Walmart",
+        "antecedent_category": "Activities Related to Credit Intermediation",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5907692307692308,
+        "support": 1.676876263300531e-05,
+        "lift_raw": 31.196406029771605,
+        "avg_crossshop_pct": 59.07692307692308,
+        "edge_count": 13,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Sunoco",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5904347826086956,
+        "support": 2.9667810812240166e-05,
+        "lift_raw": 31.178745020923223,
+        "avg_crossshop_pct": 59.04347826086956,
+        "edge_count": 23,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Mexican Inn Cafe",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.59,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 31.155785709420336,
+        "avg_crossshop_pct": 59.0,
+        "edge_count": 7,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "The Cheesecake Factory",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.59,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 31.155785709420336,
+        "avg_crossshop_pct": 59.0,
+        "edge_count": 7,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Meineke Car Care Centers",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5888235294117647,
+        "support": 2.192838190469925e-05,
+        "lift_raw": 31.093660513588993,
+        "avg_crossshop_pct": 58.88235294117647,
+        "edge_count": 17,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Valvoline Express Care",
+        "consequent": "H-E-B",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.5883333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 54.69552764120399,
+        "avg_crossshop_pct": 58.833333333333336,
+        "edge_count": 6,
+        "lift": 4.2
+      },
+      {
+        "antecedent": "uBreakiFix",
+        "consequent": "Kroger",
+        "antecedent_category": "Electronics and Appliance Stores",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.588,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 32.560542,
+        "avg_crossshop_pct": 58.8,
+        "edge_count": 5,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Take 5 Oil Change",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5878571428571429,
+        "support": 7.223466980371518e-05,
+        "lift_raw": 31.042629102727528,
+        "avg_crossshop_pct": 58.785714285714285,
+        "edge_count": 56,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Taco Bell",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5872131147540983,
+        "support": 0.00023605258167999784,
+        "lift_raw": 31.008620286508375,
+        "avg_crossshop_pct": 58.721311475409834,
+        "edge_count": 183,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Uptown Cheapskate",
+        "consequent": "Walmart",
+        "antecedent_category": "Used Merchandise Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5871428571428572,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 31.004910233829925,
+        "avg_crossshop_pct": 58.714285714285715,
+        "edge_count": 14,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Simple Simon\u2019s Pizza",
+        "consequent": "QuikTrip",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "Gasoline Stations",
+        "confidence": 0.5866666666666667,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 31.93021061499579,
+        "avg_crossshop_pct": 58.666666666666664,
+        "edge_count": 6,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Studio 6",
+        "consequent": "Walmart",
+        "antecedent_category": "Traveler Accommodation",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.586,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.944560043593757,
+        "avg_crossshop_pct": 58.6,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "United Refrigeration",
+        "consequent": "Walmart",
+        "antecedent_category": "Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.586,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.944560043593757,
+        "avg_crossshop_pct": 58.6,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Valvoline",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5858333333333333,
+        "support": 3.095771563016365e-05,
+        "lift_raw": 30.935758974184317,
+        "avg_crossshop_pct": 58.583333333333336,
+        "edge_count": 24,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Whataburger",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5846745562130178,
+        "support": 0.00021799391422906903,
+        "lift_raw": 30.8745681069885,
+        "avg_crossshop_pct": 58.467455621301774,
+        "edge_count": 169,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Wireless Zone",
+        "consequent": "Walmart",
+        "antecedent_category": "Wired and Wireless Telecommunications Carriers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.584,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.838947210680466,
+        "avg_crossshop_pct": 58.4,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "QuikTrip",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.58375,
+        "support": 0.00021670400941114555,
+        "lift_raw": 30.825745606566308,
+        "avg_crossshop_pct": 58.375,
+        "edge_count": 168,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "PostNet",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Support Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5828571428571429,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 30.778597020444302,
+        "avg_crossshop_pct": 58.285714285714285,
+        "edge_count": 7,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Club Pilates",
+        "consequent": "Target",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5827272727272728,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 32.883964253100224,
+        "avg_crossshop_pct": 58.27272727272727,
+        "edge_count": 11,
+        "lift": 3.5
+      },
+      {
+        "antecedent": "Buckle",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.581875,
+        "support": 2.0638477086775767e-05,
+        "lift_raw": 30.7267335757101,
+        "avg_crossshop_pct": 58.1875,
+        "edge_count": 16,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "El Pollo Regio",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5817073170731707,
+        "support": 5.2886097534862905e-05,
+        "lift_raw": 30.71787884124328,
+        "avg_crossshop_pct": 58.170731707317074,
+        "edge_count": 41,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Ross Stores",
+        "consequent": "Walmart",
+        "antecedent_category": "Department Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5813793103448276,
+        "support": 7.481447943956215e-05,
+        "lift_raw": 30.700557981345813,
+        "avg_crossshop_pct": 58.13793103448276,
+        "edge_count": 58,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Kroger",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5811864406779661,
+        "support": 7.610438425748564e-05,
+        "lift_raw": 30.69037322539567,
+        "avg_crossshop_pct": 58.11864406779661,
+        "edge_count": 59,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "ConocoPhillips",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5811764705882353,
+        "support": 2.192838190469925e-05,
+        "lift_raw": 30.689846740685237,
+        "avg_crossshop_pct": 58.11764705882353,
+        "edge_count": 17,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Knockouts",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5809090909090909,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 30.675727377996296,
+        "avg_crossshop_pct": 58.09090909090909,
+        "edge_count": 11,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Swig",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.58,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 30.627721544853888,
+        "avg_crossshop_pct": 58.0,
+        "edge_count": 10,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "John Deere",
+        "consequent": "Walmart",
+        "antecedent_category": "Machinery, Equipment, and Supplies Merchant Wholesalers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.58,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.627721544853888,
+        "avg_crossshop_pct": 58.0,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Perfumania",
+        "consequent": "Walmart",
+        "antecedent_category": "Health and Personal Care Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.58,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.627721544853888,
+        "avg_crossshop_pct": 58.0,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Yogurtland",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.58,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.627721544853888,
+        "avg_crossshop_pct": 58.0,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Take 5 Car Wash",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5795454545454546,
+        "support": 2.8377905994316678e-05,
+        "lift_raw": 30.60371862828269,
+        "avg_crossshop_pct": 57.95454545454545,
+        "edge_count": 22,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "ZIPS Car Wash",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5788,
+        "support": 3.224762044808714e-05,
+        "lift_raw": 30.564353845105916,
+        "avg_crossshop_pct": 57.88,
+        "edge_count": 25,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "YMCA",
+        "consequent": "Walmart",
+        "antecedent_category": "Individual and Family Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57875,
+        "support": 1.0319238543387883e-05,
+        "lift_raw": 30.561713524283082,
+        "avg_crossshop_pct": 57.875,
+        "edge_count": 8,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "GameStop",
+        "consequent": "Walmart",
+        "antecedent_category": "Sporting Goods, Hobby, and Musical Instrument Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5785,
+        "support": 0.00010319238543387883,
+        "lift_raw": 30.548511920168924,
+        "avg_crossshop_pct": 57.85,
+        "edge_count": 80,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Planet Fitness",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5780487804878048,
+        "support": 5.2886097534862905e-05,
+        "lift_raw": 30.52468463469458,
+        "avg_crossshop_pct": 57.80487804878049,
+        "edge_count": 41,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Supercuts",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5769642857142857,
+        "support": 7.223466980371518e-05,
+        "lift_raw": 30.467416352039077,
+        "avg_crossshop_pct": 57.69642857142857,
+        "edge_count": 56,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "JCPenney",
+        "consequent": "Walmart",
+        "antecedent_category": "Department Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5746153846153846,
+        "support": 1.676876263300531e-05,
+        "lift_raw": 30.343379302395036,
+        "avg_crossshop_pct": 57.46153846153846,
+        "edge_count": 13,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Cracker Barrel",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5742857142857143,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 30.325970593673063,
+        "avg_crossshop_pct": 57.42857142857143,
+        "edge_count": 14,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Taco Bueno",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57390625,
+        "support": 8.255390834710307e-05,
+        "lift_raw": 30.30593244457121,
+        "avg_crossshop_pct": 57.390625,
+        "edge_count": 64,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Firehouse Subs",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5733333333333334,
+        "support": 6.578514571409775e-05,
+        "lift_raw": 30.27567876847626,
+        "avg_crossshop_pct": 57.333333333333336,
+        "edge_count": 51,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Party City",
+        "consequent": "Walmart",
+        "antecedent_category": "Office Supplies, Stationery, and Gift Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5733333333333334,
+        "support": 3.095771563016365e-05,
+        "lift_raw": 30.27567876847626,
+        "avg_crossshop_pct": 57.333333333333336,
+        "edge_count": 24,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "EZPAWN",
+        "consequent": "Walmart",
+        "antecedent_category": "Nondepository Credit Intermediation",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5733333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 30.27567876847626,
+        "avg_crossshop_pct": 57.333333333333336,
+        "edge_count": 6,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Gulf Oil",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5733333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 30.27567876847626,
+        "avg_crossshop_pct": 57.333333333333336,
+        "edge_count": 6,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "HTeaO",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5725,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 30.231673421429054,
+        "avg_crossshop_pct": 57.25,
+        "edge_count": 12,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "First Cash Pawn",
+        "consequent": "Walmart",
+        "antecedent_category": "Nondepository Credit Intermediation",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5720000000000001,
+        "support": 4.514666862732199e-05,
+        "lift_raw": 30.205270213200738,
+        "avg_crossshop_pct": 57.2,
+        "edge_count": 35,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Shoe Carnival",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5718181818181818,
+        "support": 1.4188952997158339e-05,
+        "lift_raw": 30.19566904657225,
+        "avg_crossshop_pct": 57.18181818181818,
+        "edge_count": 11,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Pei Wei Asian Diner",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5715384615384616,
+        "support": 3.353752526601062e-05,
+        "lift_raw": 30.180898020989975,
+        "avg_crossshop_pct": 57.15384615384615,
+        "edge_count": 26,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Discount Tire",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5713636363636363,
+        "support": 8.513371798295004e-05,
+        "lift_raw": 30.171666130001046,
+        "avg_crossshop_pct": 57.13636363636363,
+        "edge_count": 66,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Corner Bakery Cafe",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5711111111111111,
+        "support": 1.1609143361311368e-05,
+        "lift_raw": 30.158331176350384,
+        "avg_crossshop_pct": 57.111111111111114,
+        "edge_count": 9,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "IHOP",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57,
+        "support": 7.610438425748564e-05,
+        "lift_raw": 30.09965738028744,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 59,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "LabCorp",
+        "consequent": "Walmart",
+        "antecedent_category": "Medical and Diagnostic Laboratories",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57,
+        "support": 2.0638477086775767e-05,
+        "lift_raw": 30.09965738028744,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 16,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "MOD Pizza",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57,
+        "support": 1.676876263300531e-05,
+        "lift_raw": 30.09965738028744,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 13,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Club4Fitness",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 30.09965738028744,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 7,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Murco Wall",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Building Material and Supplies Dealers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.57,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 31.053624033731552,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 6,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Clothes Mentor",
+        "consequent": "Walmart",
+        "antecedent_category": "Used Merchandise Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.57,
+        "support": 6.449524089617427e-06,
+        "lift_raw": 30.09965738028744,
+        "avg_crossshop_pct": 57.0,
+        "edge_count": 5,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Chevron",
+        "consequent": "Walmart",
+        "antecedent_category": "Gasoline Stations",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5696534653465346,
+        "support": 0.0002605607732205441,
+        "lift_raw": 30.08135812705989,
+        "avg_crossshop_pct": 56.96534653465346,
+        "edge_count": 202,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "El Pollo Loco",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5691666666666666,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 30.055652033240236,
+        "avg_crossshop_pct": 56.916666666666664,
+        "edge_count": 12,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Waffle House",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5688888888888889,
+        "support": 8.126400352917958e-05,
+        "lift_raw": 30.040983584224506,
+        "avg_crossshop_pct": 56.888888888888886,
+        "edge_count": 63,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Urban Air Trampoline Park",
+        "consequent": "Walmart",
+        "antecedent_category": "Other Amusement and Recreation Industries",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.56875,
+        "support": 2.0638477086775767e-05,
+        "lift_raw": 30.033649359716637,
+        "avg_crossshop_pct": 56.875,
+        "edge_count": 16,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Relax and Wax",
+        "consequent": "Walmart",
+        "antecedent_category": "Personal Care Services",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5685714285714285,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 30.024219642492234,
+        "avg_crossshop_pct": 56.857142857142854,
+        "edge_count": 7,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Cold Stone Creamery",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.566923076923077,
+        "support": 1.676876263300531e-05,
+        "lift_raw": 29.937176098882386,
+        "avg_crossshop_pct": 56.69230769230769,
+        "edge_count": 13,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Rent A Wheel",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5657142857142857,
+        "support": 9.029333725464397e-06,
+        "lift_raw": 29.873344166901823,
+        "avg_crossshop_pct": 56.57142857142857,
+        "edge_count": 7,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Old Navy",
+        "consequent": "Walmart",
+        "antecedent_category": "Clothing Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5656,
+        "support": 3.224762044808714e-05,
+        "lift_raw": 29.867309147878206,
+        "avg_crossshop_pct": 56.56,
+        "edge_count": 25,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Salad and Go",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.565531914893617,
+        "support": 6.062552644240381e-05,
+        "lift_raw": 29.86371381739605,
+        "avg_crossshop_pct": 56.5531914893617,
+        "edge_count": 47,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Advance Auto Parts",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Parts, Accessories, and Tire Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.565,
+        "support": 3.611733490185759e-05,
+        "lift_raw": 29.835625298004217,
+        "avg_crossshop_pct": 56.5,
+        "edge_count": 28,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Albertsons",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5648387096774193,
+        "support": 3.9987049355628046e-05,
+        "lift_raw": 29.8271081340596,
+        "avg_crossshop_pct": 56.483870967741936,
+        "edge_count": 31,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Foot Locker",
+        "consequent": "Walmart",
+        "antecedent_category": "Shoe Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5642105263157895,
+        "support": 2.4508191540546224e-05,
+        "lift_raw": 29.79393602185424,
+        "avg_crossshop_pct": 56.421052631578945,
+        "edge_count": 19,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Midas",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5633333333333334,
+        "support": 1.5478857815081825e-05,
+        "lift_raw": 29.747614603909813,
+        "avg_crossshop_pct": 56.333333333333336,
+        "edge_count": 12,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Mardel",
+        "consequent": "Walmart",
+        "antecedent_category": "Book Stores and News Dealers",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5633333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 29.747614603909813,
+        "avg_crossshop_pct": 56.333333333333336,
+        "edge_count": 6,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Cinnaholic",
+        "consequent": "Walmart",
+        "antecedent_category": "Restaurants and Other Eating Places",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5633333333333334,
+        "support": 7.739428907540913e-06,
+        "lift_raw": 29.747614603909813,
+        "avg_crossshop_pct": 56.333333333333336,
+        "edge_count": 6,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "White Cap",
+        "consequent": "7-Eleven",
+        "antecedent_category": "Machinery, Equipment, and Supplies Merchant Wholesalers",
+        "consequent_category": "Grocery Stores",
+        "confidence": 0.563,
+        "support": 1.2899048179234854e-05,
+        "lift_raw": 30.67226373858046,
+        "avg_crossshop_pct": 56.3,
+        "edge_count": 10,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Fiesta Mart",
+        "consequent": "Walmart",
+        "antecedent_category": "Grocery Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.562962962962963,
+        "support": 3.482743008393411e-05,
+        "lift_raw": 29.728056671888837,
+        "avg_crossshop_pct": 56.2962962962963,
+        "edge_count": 27,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Kwik Kar",
+        "consequent": "Walmart",
+        "antecedent_category": "Automotive Repair and Maintenance",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5628571428571428,
+        "support": 1.8058667450928794e-05,
+        "lift_raw": 29.72246869131141,
+        "avg_crossshop_pct": 56.285714285714285,
+        "edge_count": 14,
+        "lift": 3.4
+      },
+      {
+        "antecedent": "Bath & Body Works",
+        "consequent": "Walmart",
+        "antecedent_category": "Health and Personal Care Stores",
+        "consequent_category": "General Merchandise Stores, including Warehouse Clubs and Supercenters",
+        "confidence": 0.5625641025641026,
+        "support": 5.030628789901593e-05,
+        "lift_raw": 29.70699428355855,
+        "avg_crossshop_pct": 56.256410256410255,
+        "edge_count": 39,
+        "lift": 3.4
+      }
+    ]
+  }
+}
